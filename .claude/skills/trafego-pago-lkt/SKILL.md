@@ -56,6 +56,7 @@ Antes de estruturar uma operação relevante, consultar:
 - references/TRACKING-CRM-E-REMARKETING.md para rastreamento, leads e fechamento
 - references/FRAMEWORKS-DE-FUNIL.md quando houver lançamento, escada de valor ou arquitetura de funil
 - references/TIPOS-DE-FUNIL-E-MONETIZACAO.md para identificar o modelo comercial e o tipo de funil antes de estruturar mídia
+- references/WHATSAPP-MENSAGENS.md sempre que a entrega incluir mensagem pronta para WhatsApp, saudação, follow-up, cobrança, aviso, relatório ou texto de atendimento
 
 ## Processo operacional
 
@@ -175,6 +176,21 @@ Ao montar Meta Ads, entregar sempre:
    - como atribuir venda ao lead.
 
 Ao montar Google Ads, seguir o padrão específico em references/GOOGLE-ADS.md.
+
+### 5.1. Mensagens prontas para WhatsApp
+
+Sempre que a resposta incluir texto pronto para copiar e colar no WhatsApp, aplicar o padrão de `references/WHATSAPP-MENSAGENS.md`.
+
+Regras mínimas obrigatórias:
+
+- entregar a mensagem em bloco de código `text` para preservar quebras de linha;
+- usar negrito do WhatsApp com apenas um asterisco de cada lado: `*texto*`;
+- nunca usar `**texto**` para mensagem de WhatsApp;
+- usar uma linha vazia entre blocos de assunto, isto é, dois Enters;
+- usar quebra simples dentro de grupos compactos de informações relacionadas;
+- manter cada linha com até aproximadamente 117 caracteres e quebrar antes da palavra que ultrapassar esse limite;
+- não usar tabelas, pipes, headings Markdown, separadores decorativos ou writing blocks na mensagem final;
+- quando o usuário pedir apenas a mensagem, retornar apenas o conteúdo copiável, sem explicação antes ou depois.
 
 ### 6. Leitura de criativo
 
