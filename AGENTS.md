@@ -10,6 +10,9 @@ equivalente — a fonte completa e mais detalhada é [`CLAUDE.md`](CLAUDE.md).
   `_memoria/estrategia.md` antes de qualquer resposta ou decisão.
 - Antes de qualquer tarefa, checar se existe skill relevante em
   `.claude/skills/` e segui-la.
+- Para propostas, escopos, orçamentos, classificação de serviços, cadências,
+  responsáveis, aprovação e handoff, carregar `arquitetura-de-servicos-lkt`
+  antes da skill executora. Classificar pelo trabalho real, não só pelo nome.
 - Para design gráfico, social media, artes, imagens, identidade e refinamento,
   carregar `vidigal-png` e sua referência integral V22 R12; a pesquisa visual
   principal segue o protocolo adaptativo 3x1 da seção 33, com Pinterest prioritário e fontes alternativas verificadas. Aplicar Brand Scale Lock (14.1) antes do wireframe e da geração e validar a logo na peça real.
