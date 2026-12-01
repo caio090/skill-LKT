@@ -64,6 +64,7 @@ Para perguntas conceituais, responder diretamente sem criar formulário ou propo
 - referencias/taxonomia.md
 - modelos/ficha-de-servico.md
 - modelos/proposta-handoff.md
+- modelos/PROMPT_MESTRE_ESTRUTURACAO_LKT.md (prompt-mestre genérico para padronizar a estrutura da LKT, suas áreas, serviços, cadências, orçamento, execução e handoff)
 
 ## Conclusão
 Pronto para proposta: escopo, preço/fonte, entregas, limites e aceite definidos. Pronto para iniciar: autorização, insumos e responsável. Concluído: QA, aceite, arquivos verificáveis e handoff registrados. Métrica comercial é acompanhamento, não substituto do aceite.
