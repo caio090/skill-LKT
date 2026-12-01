@@ -9,6 +9,7 @@ uma skill for criada, migrada ou removida — ver regra de validação em
 | `vidigal-png` | Processo visual V22 R12: briefing, integridade de ativos, pesquisa visual adaptativa 3x1, direção de arte, tipografia, Brand Scale Lock, Anti-Chat e Quality Control | `modules/conteudo` / design visual | Prompt consolidado Vidigal PNG V22 R12 fornecido pelo usuário |
 
 | `promptificacao-programacao-lkt` | Prompts de programação numerados, contexto, execução, validação e relatório por evidências | `modules/operacional` | Padrão definido pelo usuário |
+| `arquitetura-de-servicos-lkt` | Classifica serviços, nomes técnicos e fases; organiza escopo, preço, responsáveis, produção, cadência e handoff | `modules/operacional` / comercial / estratégia | Processo de classificação e entrega definido com a Lokat em 01/12/2026 |
 
 ## Skills obrigatórias em cadeia
 
