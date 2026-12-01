@@ -5,6 +5,9 @@ skill(s) usada(s) e memória consultada.
 
 | Tipo de pedido | Módulo | Skill(s) | Memória consultada |
 |---|---|---|---|
+| Classificação de serviço, proposta, escopo e orçamento | `modules/produtos-e-ofertas` + `modules/operacional` | `arquitetura-de-servicos-lkt` | produtos-e-servicos, processos, empresa, cliente, projeto |
+| Cadência de produção, responsabilidades, aprovação e handoff | `modules/operacional` | `arquitetura-de-servicos-lkt` → skill executora específica | processos, equipe, cliente, projeto |
+| Refresh, redesign, rebranding e aplicações de marca | `modules/posicionamento` / `modules/conteudo` | `arquitetura-de-servicos-lkt` → `vidigal-png` para execução visual | marca, preferencias, cliente, projeto |
 | Diagnóstico de negócio/marca | `modules/diagnostico` | _a definir na migração_ | empresa, cliente, produtos-e-servicos |
 | Briefing de projeto | `modules/briefing` | _a definir na migração_ | cliente, projeto |
 | Plano estratégico | `modules/estrategia` | _a definir na migração_ | estrategia, metricas |
