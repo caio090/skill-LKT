@@ -3,42 +3,40 @@ name: producao-audiovisual-completa
 description: Orquestra produção audiovisual do briefing à distribuição, incluindo pesquisa de Reels, análise de referências, guia de estilo, roteiro, storyboard, captação, edição com IA e aprovação. Use quando o usuário pedir um vídeo completo, uma série de conteúdos ou o processo audiovisual integrado.
 ---
 
-# producao-audiovisual-completa | Orquestrador audiovisual
+# producao-audiovisual-completa | Orquestrador audiovisual do ContentOS
 
-Esta é a skill central do módulo audiovisual do LKT. Coordena etapas e chama especialistas, sem duplicar funções nem obrigar o usuário a percorrer etapas desnecessárias.
+Esta é a skill central do módulo audiovisual do LKT. Coordena pesquisa, roteiro, produção, edição, aprovação, agenda e aprendizado. Chama especialistas e escolhe o caminho adequado ao pedido.
 
-## Encaminhamento isolado
-- Pesquisa de Reels: pesquisa-reels-virais-lkt.
-- Análise de um vídeo: analisar-video.
-- Guia visual: estilo-video-lkt.
-- Edição de gravação: edicao-video-ia-lkt.
-- Roteiro curto: roteiro.
-- Roteiro de produção com cenas: roteiro-audiovisual.
+## Três skills especializadas
+1. **Pesquisa e desmontagem:** pesquisa-reels-virais-lkt, apoiada por analisar-video.
+2. **Guia de estilo:** estilo-video-lkt.
+3. **Edição assistida:** edicao-video-ia-lkt, apoiada pelas skills de motion, áudio, legenda e vídeo vertical.
 
-Se o usuário pedir uma etapa isolada, encaminhe diretamente para a skill correspondente.
+As três são módulos separados para facilitar manutenção e instalação. Não são três etapas obrigatórias em todo pedido. O orquestrador usa apenas o que a tarefa exige.
 
-## Fluxo completo
-1. Briefing e objetivo: briefing-audiovisual para público, mensagem, objetivo, plataforma, duração, orçamento, prazo e aprovação.
-2. Pesquisa opcional: pesquisa-reels-virais-lkt. Apresente de 3 a 5 referências e aguarde aprovação antes de baixar ou transcrever.
-3. Análise: analisar-video para estrutura. Se exigir análise plano a plano e rea-video estiver instalado, use como apoio. Extraia estrutura, não falas ou ativos de terceiros.
-4. Guia visual: estilo-video-lkt para analisar 3 a 5 referências e criar estilo.md. Aprove antes de usar em série ou edição final.
-5. Roteiro: roteiro para vídeos curtos; roteiro-audiovisual para várias cenas; video-planning para brief, script, cena e duração; storyboard e lista-de-planos para detalhamento.
-6. Captação: plano-de-captacao e direcao-de-cena para equipamento, equipe, enquadramento, áudio, continuidade e materiais.
-7. Edição: briefing-de-edicao para orientar a equipe. Com ambiente local e pedido de edição assistida por IA, use edicao-video-ia-lkt.
-8. Aprovação e distribuição: aprovar-post e plano-de-distribuicao. Publicação e agendamento externos exigem autorização explícita.
-9. Aprendizado: depois da publicação, leia dados reais e registre o que funcionou, o que mudar e a próxima hipótese. Não invente métricas.
+## Fluxo ContentOS
+1. Briefing e objetivo: briefing-audiovisual.
+2. Pesquisa: pesquisa-reels-virais-lkt para descobrir e selecionar referências, quando necessário.
+3. Desmontagem: transcrição, estrutura narrativa e leitura plano a plano. Use rea-video opcionalmente para relatório e VIDEO.md.
+4. Roteiro: gere roteiro-maquina.md com GANCHO, ESTRUTURA, CORPO e CHAMADA, além da decupagem completa.
+5. Guia visual: estilo-video-lkt cria estilo.md a partir de 3 a 5 referências aprovadas.
+6. Produção: roteiro-audiovisual, storyboard, lista-de-planos, plano-de-captacao e direcao-de-cena.
+7. Pós-produção: voz/narração, animação, legendas, mixagem, cortes, preview e edição local via edicao-video-ia-lkt.
+8. Reels de teste: crie variações controladas de gancho ou primeira imagem e defina métrica e critério de decisão.
+9. Aprovação: mostre roteiro, preview, legenda, capa, CTA e pendências. Só avance após aprovação humana.
+10. Agenda e publicação: registre no calendário do ContentOS. Agendamento e publicação externos exigem integração funcional e autorização explícita.
+11. Aprendizado: leia métricas reais depois da publicação e registre o que repetir, ajustar ou abandonar.
 
-## Regras
-- Use o conjunto mínimo de skills que resolve o pedido.
-- Não transforme todo Reel em produção institucional.
-- Pesquisa é opcional quando conceito e roteiro já estão aprovados.
-- Guia de estilo é importante para séries, mas não deve atrasar peça simples sem necessidade.
-- Referência nunca é fonte de imagens, voz, música ou falas para republicação.
+## Modo rápido
+Se o usuário já entregar vídeo, roteiro ou referência aprovada, pule pesquisa e briefing repetidos. Vá direto à análise, correção ou edição solicitada.
+
+## Pastas locais
+Use três pastas principais: Vídeo bruto, Referências e Vídeos prontos. Mantenha CLAUDE.md e estilo.md na raiz. Não altere os originais.
+
+## Limites
+- Números como 3.700 vídeos, 625 criadores e 14 publicações aparecem como exemplos visuais no vídeo de demonstração. Não os trate como resultados reais ou capacidade já instalada do LKT.
+- A tela também exibe um cartão de 12 regras para o gancho, mas o conteúdo não está legível. Não invente a lista nem diga que foi copiada.
+- Clonagem de voz exige consentimento explícito.
+- Referências ensinam estrutura, não autorizam reutilizar imagem, voz, música ou roteiro de terceiros.
+- Não prometa pesquisa em lote, execução noturna, render, agendamento ou publicação sem ferramenta e execução confirmadas.
 - Arquivos originais nunca são sobrescritos.
-- Preview e aprovação humana antes do render final e da publicação.
-
-## Pastas de edição local
-Arquivo Bruto guarda originais; Referências guarda vídeos aprovados e análises; Imagens guarda logos, B-roll e músicas licenciadas; Saida guarda entregáveis. As três primeiras são pastas de entrada, não três skills independentes.
-
-## Saídas
-Roteiro, storyboard quando aplicável, lista de captação, guia de estilo, briefing de edição, arquivos finais e aprovação. Salve na pasta ativa do projeto em 06-audiovisual/, respeitando a organização existente.

@@ -1,85 +1,105 @@
-# Tutorial LKT | Pesquisa, estilo e edição de vídeo com IA
+# Tutorial LKT | Como preparar e editar vídeos com IA
 
-O fluxo reúne três operações que podem ser usadas juntas ou separadamente: pesquisa de Reels, guia visual com referências e edição local com Claude Code, HyperFrames e FFmpeg.
+Este tutorial combina o que aparece nos dois vídeos de referência: o primeiro ensina o ambiente local e a edição; o segundo mostra a operação de conteúdo, da pesquisa de Reels à aprovação e agenda.
 
-## 1. Preparar o ambiente
-A edição local precisa acessar os arquivos do computador. No Claude Code, escolha ambiente Local. Uma sessão Cloud não enxerga automaticamente pastas locais.
+## 1. Montar o ambiente
+Abra Claude Desktop ou Claude Code com acesso local. Escolha o computador local e abra a pasta raiz do projeto.
 
-Requisitos do HyperFrames: Node.js 22.19+, FFmpeg, Claude Code com acesso local e internet para instalação inicial. rea-video é opcional e exige Python 3.10+ e FFmpeg. yt-dlp é opcional para links individuais. Não instale Remotion por padrão.
+O tutorial usa três pastas principais:
+
+~~~text
+Editor de Vídeo/
+├── CLAUDE.md
+├── estilo.md
+├── Vídeo bruto/
+├── Referências/
+└── Vídeos prontos/
+~~~
+
+- Vídeo bruto: gravações originais.
+- Referências: vídeos aprovados para estudar linguagem visual e estrutura.
+- Vídeos prontos: roteiros, previews, legendas, relatórios e exports.
+
+Não altere os originais. Mantenha CLAUDE.md e estilo.md na raiz.
+
+## 2. Instalar ferramentas
+O primeiro vídeo mostra quatro ferramentas:
+
+| Ferramenta | Função |
+|---|---|
+| HyperFrames | Composição, motion e renderização via HTML/CSS/JS |
+| FFmpeg | Inspeção, cortes, junção e processamento de áudio/vídeo |
+| Whisper | Transcrição local de fala e geração de legendas |
+| yt-dlp | Obtenção de referências individuais autorizadas |
+
+HyperFrames requer Node.js 22.19+ e FFmpeg. Instale o conjunto oficial de skills:
 
 ~~~bash
-node --version
-ffmpeg -version
 npx skills add heygen-com/hyperframes
 npx hyperframes doctor
 npx hyperframes skills update
 ~~~
 
-No seletor, escolha Core Skills. Confirme a documentação oficial se os comandos mudarem. Use permissões Manual no primeiro uso. Aprove cada instalação e comando. Não use Bypass Permissions. Faça primeiro um teste curto.
+Escolha Core Skills no seletor. Execute na pasta do projeto e consulte a documentação oficial se houver mudança.
 
-## 2. Pastas do projeto
-~~~text
-Editor de Vídeo/
-├── CLAUDE.md
-├── estilo.md
-├── Arquivo Bruto/
-├── Referências/
-└── Imagens/
-~~~
-
-Arquivo Bruto guarda gravações originais e nunca deve ser modificado. Referências guarda vídeos aprovados, análises, relatórios e transcrições. Imagens guarda logos, fotos, B-roll, fontes e músicas autorizadas. Saida é criada para MP4, SRT, lista de cortes e revisão.
+Whisper oficial:
 
 ~~~bash
-mkdir -p "Editor de Vídeo/Arquivo Bruto" "Editor de Vídeo/Referências" "Editor de Vídeo/Imagens"
+python -m pip install -U openai-whisper
+whisper "Vídeo bruto/arquivo.mp4" --language Portuguese --model turbo --output_format srt
 ~~~
 
-Crie CLAUDE.md na raiz com regras de proteção dos originais, destino dos arquivos, idioma, estilo aprovado e exigência de preview.
+Whisper depende de FFmpeg. yt-dlp é opcional e só deve ser usado com links individuais autorizados e respeitando os termos da plataforma.
 
-## 3. Pesquisa e estilo
-Use pesquisa-reels-virais-lkt para descobrir referências. O ranking compara plays do Reel com a mediana recente do próprio criador. Antes de coleta paga com Apify, estime custo, defina teto e espere aprovação.
+## 3. Travar o estilo
+Separe de 3 a 5 referências aprovadas em Referências. Peça ao LKT para analisar paleta, tipografia, legendas, posição, ritmo, cortes, enquadramento, zoom, transições, trilha, efeitos, motion e safe zones.
 
-Aprove de 3 a 5 referências antes de baixar ou transcrever. Depois peça:
+O LKT cria estilo.md com regras objetivas. Aprove o guia antes de usá-lo como padrão de uma série. Não copie elementos proprietários dos criadores.
 
-~~~text
-Analise estas referências apenas para aprender a linguagem visual.
-Não reutilize imagens, áudio, falas ou elementos proprietários.
-Descreva paleta, tipografia, legendas, posição, ritmo dos cortes,
-enquadramento, zoom, transições, trilha e efeitos. Crie estilo.md
-com regras objetivas e cinco decisões para eu aprovar. Não edite ainda.
-~~~
-
-## 4. Primeira edição
-Copie uma gravação para Arquivo Bruto. Nunca mova o único original nem o sobrescreva.
+## 4. Gravar e editar
+Copie uma gravação para Vídeo bruto. Peça ao LKT:
 
 ~~~text
-Edite Arquivo Bruto/[NOME DO ARQUIVO] seguindo estilo.md aprovado.
-Primeiro inspecione o vídeo e explique o plano.
-Detecte pausas longas e monte uma lista de cortes para revisão.
+Edite o vídeo da pasta Vídeo bruto seguindo o estilo.md aprovado.
+Primeiro inspecione o arquivo e explique o plano.
+Detecte pausas e monte uma lista de cortes para revisão.
 Corte áudio e vídeo juntos para manter a sincronia.
-Transcreva em português somente depois dos cortes.
-Revise nomes próprios e números comigo antes das legendas.
-Use apenas ativos autorizados da pasta Imagens.
-Se não houver música licenciada, não adicione trilha.
-Gere preview antes do render final.
-Salve em Saida o MP4, o SRT e a lista de cortes.
-Não altere Arquivo Bruto.
+Transcreva em português depois dos cortes.
+Revise nomes e números antes de gerar as legendas.
+Use somente materiais autorizados.
+Gere um preview antes do render final.
+Salve MP4, SRT, lista de cortes e revisão em Vídeos prontos.
+Não altere o original.
 ~~~
 
-Detecção de silêncio é sugestão. Ouça os trechos e preserve pausas intencionais. Não remova silêncio somente do áudio de um vídeo.
+Detecção de silêncio é sugestão, não ordem. Preserve pausas intencionais. Não remova silêncio somente do áudio.
 
-## 5. Revisão e entrega
-Exemplos: "Suba a legenda para não cobrir meu rosto", "Suavize o corte em 00:42", "Reduza a música durante a fala". Gere novo preview e só renderize a versão final após aprovação.
+## 5. Fluxo de conteúdo do segundo vídeo
+A demonstração mostra uma operação de ContentOS:
+1. Buscar Reels por nicho e criadores.
+2. Selecionar uma referência.
+3. Transcrever e desmontar o vídeo.
+4. Escrever roteiro-maquina.md com GANCHO, ESTRUTURA, CORPO e CHAMADA.
+5. Preparar voz, cenas/animação e legendas.
+6. Criar variações para Reels de teste.
+7. Revisar e aprovar.
+8. Colocar na agenda e publicar com autorização.
+9. Ler resultados e alimentar as próximas pautas.
 
-Saida deve conter MP4, SRT, lista de cortes com tempos e motivos, relatório de revisão e projeto editável quando aplicável. Não publique nem agende automaticamente.
+A tela mostra exemplos de 3.700 vídeos, 625 criadores e 14 publicações. São números ilustrativos da demonstração, não dados reais do LKT. Também exibe um cartão com 12 regras para o gancho, mas o conteúdo não está legível; não invente essas regras.
 
-## Ferramentas opcionais
-rea-video pode gerar relatório e VIDEO.md para análise plano a plano. Instale apenas quando necessário e aprovado:
+A demonstração mostra voz clonada. No LKT, clonagem só pode ocorrer com autorização explícita da pessoa. Agenda e publicação só funcionam quando a integração está conectada e autorizada.
+
+## 6. Desmontagem técnica opcional
+rea-video analisa um vídeo plano a plano e gera relatório e VIDEO.md, separando o que é visto do que é inferido. Requer Python 3.10+ e FFmpeg. Instale quando a desmontagem técnica for necessária e aprovada:
 
 ~~~text
 Install https://github.com/JuneYaooo/rea-video, then break down this video: /caminho/para/video.mp4
 ~~~
 
-yt-dlp pode baixar links individuais aprovados. Não contorne login, bloqueios ou limites. Rhubarb só é necessário para lip-sync de personagem 2D.
+rea-video não renderiza o vídeo final. Use HyperFrames e FFmpeg para edição.
 
-## Limitações
-Apify pode gerar custos. A edição local precisa de acesso aos arquivos. O tutorial de referência não comprovou o fluxo completo de ponta a ponta nem compatibilidade integral com Windows; faça piloto curto. Não há garantia de alcance, tempo de render ou consumo de plano.
+## 7. Entrega e aprovação
+Em Vídeos prontos, entregue MP4 final, SRT, roteiro-maquina.md, cortes.md com tempos e motivos, revisao.md com pendências e projeto editável quando aplicável.
+
+Gere preview, revise áudio, cortes, legendas e sincronização. Só renderize a versão final depois da aprovação. Não publique nem agende automaticamente.

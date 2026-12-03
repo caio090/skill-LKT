@@ -1,17 +1,18 @@
 # Ferramentas externas do fluxo audiovisual LKT
 
-O código destas ferramentas não foi copiado para este repositório.
+O LKT orienta a instalação das ferramentas oficiais. Não redistribui o código delas neste repositório.
 
-| Ferramenta | Uso | Origem | Licença / condição |
+| Ferramenta | Uso | Origem | Observação |
 |---|---|---|---|
-| HyperFrames | Render HTML/CSS/JS e mídia, preview e CLI | https://github.com/heygen-com/hyperframes | Apache-2.0 no repositório oficial |
-| rea-video | Análise plano a plano, VIDEO.md e relatório | https://github.com/JuneYaooo/rea-video | Apache-2.0 no repositório oficial |
-| FFmpeg | Inspeção, corte, áudio e exportação | https://ffmpeg.org/ | Ferramenta externa; confira licença da build |
-| yt-dlp | Download de links individuais aprovados | https://github.com/yt-dlp/yt-dlp | Ferramenta externa; respeite termos da plataforma |
-| Apify Instagram Reel Scraper | Metadados públicos para pesquisa | https://apify.com/apify/instagram-reel-scraper | Serviço externo pago, sujeito a termos e custos |
+| HyperFrames | Composição, motion e render via HTML/CSS/JS | https://github.com/heygen-com/hyperframes | Node.js 22.19+ e FFmpeg |
+| FFmpeg | Inspeção, cortes, áudio e exportação | https://ffmpeg.org/ | Licença da build varia conforme configuração |
+| Whisper | Transcrição local e legendas | https://github.com/openai/whisper | MIT; requer FFmpeg |
+| yt-dlp | Download de referências individuais autorizadas | https://github.com/yt-dlp/yt-dlp | Respeitar termos e direitos |
+| rea-video | Desmontagem plano a plano, relatório e VIDEO.md | https://github.com/JuneYaooo/rea-video | Apache-2.0; Python 3.10+ e FFmpeg |
+| Apify Instagram Reel Scraper | Coleta opcional de metadados públicos | https://apify.com/apify/instagram-reel-scraper | Serviço externo pago, não é requisito do tutorial |
 
 ## HyperFrames
-A skill LKT não redistribui o código nem o pacote oficial de skills do HyperFrames. Orienta o projeto consumidor a instalar a versão oficial:
+Instale as skills oficiais na pasta do projeto:
 
 ~~~bash
 npx skills add heygen-com/hyperframes
@@ -19,15 +20,19 @@ npx hyperframes doctor
 npx hyperframes skills update
 ~~~
 
-Escolha Core Skills no instalador e confirme os requisitos atuais na documentação oficial.
+Escolha Core Skills no seletor. A documentação oficial indica Node.js 22.19+ e FFmpeg. HyperFrames cria composição e motion; não gera filmagens reais por si só.
+
+## Whisper
+A instalação oficial documentada é:
+
+~~~bash
+python -m pip install -U openai-whisper
+~~~
+
+O CLI usa FFmpeg para ler arquivos e pode transcrever em português e gerar SRT. Consulte a documentação oficial para opções e compatibilidade do sistema.
 
 ## rea-video
-É ferramenta de análise, não renderizador. Pode ser instalada como CLI ou plugin do Claude Code. Instale ou execute apenas quando o usuário pedir análise plano a plano e aprovar os comandos.
+É ferramenta de análise, não renderizador. Gera relatório e VIDEO.md com análise por plano, incluindo câmera, iluminação, texto, edição e áudio. Use como complemento opcional, não como substituto de HyperFrames.
 
-## Apify e privacidade
-Antes de coletar, confira preços e add-ons, defina limite máximo, use token em variável de ambiente, colete somente metadados necessários, respeite termos e LGPD e aprove referências antes de baixar vídeos.
-
-## Não instaladas por padrão
-Remotion não faz parte do fluxo padrão porque HyperFrames cobre a necessidade principal de render. Rhubarb Lip Sync é opcional para personagem 2D.
-
-O LKT não apresenta ferramentas externas como autoria própria. A instalação é feita da fonte oficial, com aprovação do usuário.
+## Privacidade e direitos
+Use links e vídeos autorizados. Não contorne login, bloqueios ou limites. Clonagem de voz exige autorização explícita. O LKT não apresenta ferramentas externas como autoria própria.
