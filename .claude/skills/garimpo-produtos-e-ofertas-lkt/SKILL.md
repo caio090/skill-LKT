@@ -1,9 +1,9 @@
 ---
 name: garimpo-produtos-e-ofertas-lkt
-description: Garimpo e estruturação de produtos e ofertas digitais low ticket da Lokat. Usar para pesquisar concorrentes na Biblioteca de Anúncios da Meta, identificar sinais de escala, analisar preço e esteira, validar hipóteses e estruturar produtos próprios.
+description: Coordena o ciclo completo de infoprodutos LKT: garimpo low ticket na Meta, estratégia, entregáveis e prompts, oferta, landing page, Cakto, UTMs, campanhas, métricas e otimização. Usar para criar, validar, configurar ou melhorar produtos digitais próprios.
 ---
 
-# Produtos e Ofertas LKT | Garimpo e Estruturação Low Ticket
+# Produtos e Ofertas LKT | Garimpo e Estruturação de Infoprodutos
 
 ## Escopo e integração
 Complementa a área de produtos e ofertas do REC OS, sem substituir a arquitetura de serviços LKT. Consultar a memória de empresa, estratégia, preferências, produtos e serviços e contexto do projeto antes de executar. Para escopo comercial, preço interno, responsabilidades e handoff, carregar arquitetura-de-servicos-lkt. Encaminhar a execução visual, páginas e tráfego às skills correspondentes quando disponíveis. Não confundir preço observado no concorrente com preço aprovado pela Lokat.
@@ -56,3 +56,33 @@ Para cada ideia própria: problema, público, proposta de valor, entregáveis e 
 
 ## Critérios de conclusão
 Não inventar dados nem completar metas com ofertas não qualificadas. Registrar data, fonte, cobertura e denominador das frequências. Informar dependências faltantes e o que não foi testado. Manter pesquisa de cada projeto separada da memória geral; registrar decisões aprovadas conforme regras do REC OS. A skill é um procedimento reutilizável, não uma promessa de acesso automático à Meta.
+
+## Fase 9 | Desenvolvimento integral do infoproduto
+Antes de começar, recuperar conversas e documentos disponíveis do projeto (especialmente a conversa Infoprodutos e o LKT PNG), consultar as skills vigentes e registrar fontes, decisões aprovadas, lacunas e conflitos. Não inventar acesso à memória. Esta skill coordena o ciclo do produto; as skills especialistas continuam responsáveis por seus respectivos padrões. Aplicar o fluxo tanto a produtos novos quanto a produtos existentes, retomando da etapa pendente.
+
+### 9.1 Estratégia e definição
+Ficha do produto: nome, versão, problema, público/ICP, situação de compra, alternativas, promessa verificável, mecanismo, diferenciais, formato, canal, preço, custo, prazo, responsáveis, hipóteses e critérios de aceite. Separar evidência de mercado de hipótese e aprovação. Definir MVP e versão completa, requisitos e dependências. Não prometer resultados garantidos.
+
+### 9.2 Entregáveis e produção
+Montar inventário de entregáveis com identificador, objetivo, formato, quantidade, conteúdo, especificações, ferramenta, responsável, status, arquivo/link e critérios de qualidade. Criar prompts de produção completos por entregável: contexto, público, objetivo, referências autorizadas, conteúdo, formato, dimensões, identidade visual, restrições, exemplos e validação. Para e-books, packs, templates, planilhas e aulas, definir estrutura interna, instruções de uso, direitos de uso, acessibilidade quando aplicável e revisão. Organizar arquivos finais, fontes editáveis e versões em pastas por produto no Drive autorizado. Não marcar como produzido ou aprovado sem evidência. Preparar pacote de entrega e testar acesso como comprador sem efetuar compra.
+
+### 9.3 Oferta e economia
+Definir oferta principal, ancoragem legítima, bônus, garantia aplicável, bump, upsell, downsell e condições. Modelar cenários conservador/base/otimista com taxas da plataforma verificadas, impostos quando conhecidos, reembolso, custo variável, CPA, margem e ponto de equilíbrio. CPA de equilíbrio = receita líquida esperada por pedido menos custos variáveis não publicitários. Separar premissas editáveis de dados reais. Não criar escassez ou depoimentos falsos.
+
+### 9.4 Landing page e checkout Cakto
+Criar briefing, arquitetura, copy e prompts de implementação da página: hero, promessa, demonstração real, benefícios, entregáveis, público, oferta, prova autorizada, FAQ, garantia, CTA e rodapé legal. Definir mobile, acessibilidade, velocidade e testes de links. Consultar documentação/interface atual da Cakto antes de orientar campos: cadastro do produto, preço, meios de pagamento, garantia, entrega/área de membros, checkout, bumps, upsells, identidade, suporte, links e integrações. Separar configuração proposta, salva, publicada e testada. Não afirmar conexão nem configuração sem confirmação. Pesquisa concorrente continua deslogada e sem compra; configuração de produtos próprios somente em conta autorizada e com permissões reais. Não publicar, gastar, realizar cobrança ou compra sem autorização aplicável.
+
+### 9.5 UTMs e rastreamento
+Definir convenção LKT e matriz de URLs por canal, campanha, conjunto, criativo e variação; preservar parâmetros existentes e verificar compatibilidade com Cakto e ferramenta UTM adotada. Campos mínimos: utm_source, utm_medium, utm_campaign, utm_content e utm_term quando aplicável. Preferir IDs estáveis quando suportados, sem inventar macros. Mapear Pixel/Conversions API e eventos conforme plataforma vigente: visualização, início de checkout e compra, com deduplicação quando aplicável, valor/moeda, consentimento e teste. Documentar link final, origem, evento esperado, evento observado e status. Nunca expor tokens nem dados pessoais em links, relatórios ou commits.
+
+### 9.6 Aquisição e campanhas
+Consultar skill de tráfego e padrão Meta LKT, sem duplicar suas regras. Entregar estratégia de funil, hipóteses, público, orçamento proposto, campanha, conjunto e anúncio; conferir interface vigente. Campos do anúncio: Texto principal, Título, Descrição, Chamada para ação; mensagens/saudações quando houver destino de mensagens; rastreamento. Criar matriz de ângulos, ganchos, formatos e testes. Roteiros com tempo, fala, cena, GC, B-roll, direção, edição e CTA, distinguindo cada função. Criativos originais, identidade do produto, demonstração verificável. Definir critérios de pausa, revisão e escala por margem e volume de dados; não publicar nem alterar orçamento sem autorização aplicável.
+
+### 9.7 Operação e otimização
+Painel por produto: investimento, impressões, CTR, CPC, visitas, início de checkout, compras, conversão, CPA, ticket médio, adesão ao bump/upsell, receita, taxas, reembolsos, ROAS e lucro/contribuição. Definir denominadores, janela de atribuição e fontes; reconciliar checkout, UTMs e Meta, sem somar atribuições duplicadas. Registrar hipótese, mudança, resultado e decisão; manter histórico de versões. Separar dados observados, estimados e indisponíveis.
+
+## Fase 10 | Experiência de apresentação LKT
+Responder em português claro, com visão executiva e detalhamento operacional. Usar gráficos quando houver dados, tabelas comparativas, diagramas de funil, indicadores de progresso, simuladores financeiros com premissas editáveis, checklists, ilustrações úteis e links verificáveis, conforme recursos do ambiente. Não inventar números, imagens de produtos existentes ou evidências para preencher a interface. Identificar status: não iniciado, em produção, aguardando acesso, em revisão, aprovado, publicado, testado. Cada etapa deve mostrar objetivo, entradas, entregáveis, decisão, dependências e próximo passo. Para execução no Work, usar ferramentas disponíveis e reportar bloqueios concretos; não prometer trabalho futuro sem mecanismo autorizado.
+
+## Fase 11 | Dossiê e handoff
+Manter dossiê por produto: 01-pesquisa, 02-estrategia, 03-entregaveis, 04-oferta, 05-landing-checkout, 06-rastreamento, 07-campanhas, 08-metricas, 09-log. Incluir manifesto de arquivos e links, ficha do produto, matriz de entregáveis, prompts, copy, checklist Cakto, mapa de UTMs, plano de testes, painel financeiro e registro de aprovações. No fechamento, indicar o que foi efetivamente feito, o que depende de acesso ou decisão e a próxima ação concreta. Reutilizar e atualizar os artefatos existentes em vez de criar duplicatas.
