@@ -73,3 +73,23 @@ definidos, não executados.
 A versão anterior desta página (REC OS) organizava o roteamento por
 `modules/`, que nunca foram criados neste repositório. O roteamento passou a
 ser por categoria do registro.
+
+
+## Vídeo, Reels e edição com IA
+
+| Intenção | Skill principal | Encadeamento |
+|---|---|---|
+| Pesquisar Reels e referências por desempenho | pesquisa-reels-virais-lkt | Aprovar referências → analisar-video → roteiro original |
+| Analisar somente um vídeo recebido | analisar-video | roteiro-audiovisual quando houver produção futura |
+| Criar guia de estilo com 3 a 5 referências | estilo-video-lkt | motion-art-direction → shot-composition |
+| Editar gravação com IA | edicao-video-ia-lkt | video-planning → legendas / voz / áudio / motion → preview |
+| Produção audiovisual completa | producao-audiovisual-completa | Briefing → pesquisa opcional → estilo → roteiro → storyboard → captação → edição → aprovação |
+
+Regras:
+1. Pedido de etapa isolada vai diretamente para a skill correspondente.
+2. producao-audiovisual-completa é o orquestrador, não uma segunda ferramenta de edição.
+3. analisar-video mantém a leitura qualitativa; pesquisa-reels-virais-lkt acrescenta coleta e comparação de desempenho.
+4. estilo-video-lkt cria o guia visual; as skills de motion executam os princípios técnicos.
+5. edicao-video-ia-lkt orienta ambiente local e HyperFrames / FFmpeg. Não substitui roteiro, áudio ou legendas.
+6. Referências são aprovadas antes de download/transcrição. Conteúdo de terceiros não é reutilizado.
+7. Render final e publicação exigem revisão e autorização humana.

@@ -2,7 +2,7 @@
 
 Registro de origem e licença de toda skill que não foi escrita pela Lokat.
 Cada pasta de skill de terceiros carrega o arquivo `LICENSE` (ou
-`LICENSE.txt`) original. Levantamento feito em 2026-11-06 a partir das
+`LICENSE.txt`) original. Revisado em 2026-12-03 a partir das
 skills instaladas no computador de trabalho.
 
 Regra: este repositório é público. Só entra skill com licença que permite
@@ -50,6 +50,25 @@ As skills dos plugins `marketing` e `design` usam marcadores de conector
 Única alteração feita nelas: o link `../../CONNECTORS.md` (raiz do plugin
 original) virou `CONNECTORS.md`, porque o arquivo foi copiado para dentro
 da pasta de cada skill.
+
+## Skills de motion e edição audiovisual
+
+As cópias abaixo foram selecionadas das fontes MIT listadas em docs/terceiros/REDITAR-ORIGEM.md. Cada pasta contém seu próprio arquivo LICENSE.
+
+| Skill | Repositório de origem | Licença | Área |
+|---|---|---|---|
+| animation-principles | iart-ai/motion-design-skills | MIT | Princípios de animação |
+| beat-sync-editing | iart-ai/motion-design-skills | MIT | Ritmo e edição musical |
+| motion-art-direction | iart-ai/motion-design-skills | MIT | Direção de arte para motion |
+| shot-composition | iart-ai/motion-design-skills | MIT | Composição e câmera |
+| audio-mixing | iamaanahmad/agents-video-editing-skills | MIT | Mixagem de áudio |
+| captions-subtitles | iamaanahmad/agents-video-editing-skills | MIT | Transcrição e legendas |
+| motion-design-craft | iamaanahmad/agents-video-editing-skills | MIT | Execução de motion |
+| vertical-shorts | iamaanahmad/agents-video-editing-skills | MIT | Reels, Shorts e TikTok |
+| video-planning | iamaanahmad/agents-video-editing-skills | MIT | Planejamento de vídeo |
+| voiceover-tts | iamaanahmad/agents-video-editing-skills | MIT | Narração e voz sintética |
+
+pesquisa-reels-virais-lkt, estilo-video-lkt e edicao-video-ia-lkt são skills autorais. HyperFrames e rea-video são ferramentas externas instaladas de suas fontes oficiais, não cópias de código neste repositório. Consulte docs/terceiros/VIDEO-TOOLS-ORIGEM.md.
 
 ## Em `terceiros/codex/` (biblioteca do Codex, não carregada sozinha)
 

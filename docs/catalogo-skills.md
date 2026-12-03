@@ -4,7 +4,7 @@
 > [`registry/skills.json`](../registry/skills.json). Não editar à mão: altere
 > [`registry/fontes.json`](../registry/fontes.json) ou a skill e gere de novo.
 
-Em `.claude/skills/`: **170** skills — 131 do núcleo LKT System, 2 do LKT Plus (aposentadas, mantidas só como histórico) e 37 de terceiros.
+Em `.claude/skills/`: **183** skills — 134 do núcleo LKT System, 2 do LKT Plus (aposentadas, mantidas só como histórico) e 47 de terceiros.
 Em `terceiros/codex/`: **80** skills de referência para o Codex (não instaladas pelo instalador).
 
 Estados: **aprovada** (pode ser instalada) · **pendente** (falta verificar origem/licença) ·
@@ -18,16 +18,25 @@ Origem e licença detalhadas: [`skills-terceiros.md`](skills-terceiros.md) e [`l
 | Skill | Descrição | Origem | Estado |
 |---|---|---|---|
 | `analisar-video` | Analisa um vídeo já existente (próprio ou de referência/concorrente): estrutura, ritmo, gancho, retenção estimada, pontos fortes e fracos. | LKT System | aprovada |
+| `audio-mixing` | Mix voiceover, background music and sound effects for video - ducking music under speech, fades, loudness normalization (LUFS), noise reduction and music selection. | iamaanahmad/agents-video-editing-skills · MIT | aprovada |
+| `beat-sync-editing` | This skill should be used when the user asks to "cut to the beat", "fix the pacing", "edit this sequence", "sync cuts to music/BPM", "add a match cut / J-cut / L-cut", "build a... | iart-ai/motion-design-skills · MIT | aprovada |
 | `briefing-audiovisual` | Coleta o briefing de uma produção audiovisual: objetivo, mensagem, público, formato, duração, referências, orçamento e prazo. | LKT System | aprovada |
 | `briefing-de-edicao` | Prepara o briefing para o editor: seleção de melhores tomadas, ritmo, trilha, cor, legendas, versões por formato/plataforma e critério de aprovação final. | LKT System | aprovada |
+| `captions-subtitles` | Create, edit, translate and burn in captions and subtitles - transcribe speech with Whisper, write SRT/VTT/ASS files, style them, and hard-burn word-highlight captions for Short... | iamaanahmad/agents-video-editing-skills · MIT | aprovada |
 | `direcao-de-cena` | Orienta a execução no dia de gravação: o que checar antes de cada cena, direção de talento/depoimento, continuidade em tempo real e critério de "cena aprovada, pode seguir". | LKT System | aprovada |
+| `edicao-video-ia-lkt` | Prepara e executa edição de vídeos com IA usando Claude Code local, HyperFrames e FFmpeg, incluindo corte de pausas, legendas, áudio, motion, preview e exportação. | LKT System | aprovada |
+| `estilo-video-lkt` | Extrai um guia visual e de edição a partir de 3 a 5 vídeos de referência e adapta o estilo à identidade da marca. | LKT System | aprovada |
 | `lista-de-planos` | Gera a shot list (lista de planos) técnica a partir do storyboard, pronta pra equipe de câmera usar no set — ordem de captura, tipo de plano, lente sugerida, movimento de câmera. | LKT System | aprovada |
 | `plano-de-captacao` | Planeja a logística de gravação a partir do storyboard: cronograma de produção, lista de equipamentos, locação, equipe necessária, plano de áudio, continuidade e orçamento audio... | LKT System | aprovada |
 | `plano-de-distribuicao` | Define onde, quando e como o vídeo finalizado é publicado (plataforma, formato, legenda, campanha associada), e consolida o relatório de desempenho depois de publicado. | LKT System | aprovada |
-| `producao-audiovisual-completa` | Orquestra a produção audiovisual completa: briefing, conceito, roteiro, storyboard, lista de planos, plano de captação, direção de cena, briefing de edição e distribuição — enca... | LKT System | aprovada |
+| `producao-audiovisual-completa` | Orquestra produção audiovisual do briefing à distribuição, incluindo pesquisa de Reels, análise de referências, guia de estilo, roteiro, storyboard, captação, edição com IA e ap... | LKT System | aprovada |
 | `roteiro` | Escreve roteiro curto para vídeo de rede social (reels, stories, vídeo curto) a partir de uma pauta — gancho, desenvolvimento, CTA, indicação de corte/plano simples. | LKT System | aprovada |
 | `roteiro-audiovisual` | Escreve roteiro completo de produção audiovisual: cena, diálogo, ação, duração e transição, a partir do briefing. | LKT System | aprovada |
+| `shot-composition` | This skill should be used when the user asks to "compose a frame", "set up a grid", "plan shot composition", "place the focal point", "decide where elements enter and exit", "ad... | iart-ai/motion-design-skills · MIT | aprovada |
 | `storyboard` | Detalha cada cena do roteiro em plano visual: cena, plano, enquadramento, ação, diálogo, áudio, duração, transição, referência visual e necessidade de produção. | LKT System | aprovada |
+| `vertical-shorts` | Turn video into 9:16 vertical clips for YouTube Shorts, Instagram Reels and TikTok - smart reframing, blurred-background fill, safe zones, hook structure, clipping long videos i... | iamaanahmad/agents-video-editing-skills · MIT | aprovada |
+| `video-planning` | Plan a video before building it - brief, script, scene list, voiceover timing, asset checklist. | iamaanahmad/agents-video-editing-skills · MIT | aprovada |
+| `voiceover-tts` | Generate and time narration with text-to-speech (ElevenLabs, OpenAI TTS, Kokoro, Piper) or prepare a recorded voice - script prep, per-scene audio files, pacing, pronunciation,... | iamaanahmad/agents-video-editing-skills · MIT | aprovada |
 
 ## automacao
 
@@ -136,10 +145,13 @@ Origem e licença detalhadas: [`skills-terceiros.md`](skills-terceiros.md) e [`l
 
 | Skill | Descrição | Origem | Estado |
 |---|---|---|---|
+| `animation-principles` | This skill should be used when the user asks to "make this animation feel natural", "fix motion that feels stiff/floaty/cheap", "my animation looks robotic", "choose an easing c... | iart-ai/motion-design-skills · MIT | aprovada |
 | `animation-vocabulary` | Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term ("the bouncy thing when a popover opens" → Pop in; "the iOS rubber... | emilkowalski/skills · MIT | aprovada |
 | `apple-design` | Apple's approach to interface design and fluid, physical motion, translated for the web. | emilkowalski/skills · MIT | aprovada |
 | `canvas-design` | Create beautiful visual art in .png and .pdf documents using design philosophy. | anthropics/skills · Apache-2.0 | aprovada |
 | `image-edit` | Edit images on RunComfy — this skill is a smart router that matches the user's intent to the right edit model in the RunComfy catalog. | prime-skills/runcomfy-agent-skills · MIT | aprovada |
+| `motion-art-direction` | This skill should be used when the user asks to "direct a motion graphics video", "do creative/art direction for a video", "define a motion language", "set the tone and pacing",... | iart-ai/motion-design-skills · MIT | aprovada |
+| `motion-design-craft` | Motion design rules for programmatic and edited video - durations, easing, springs, staggering, read time for on-screen text, beat grids, transitions and visual hierarchy, plus... | iamaanahmad/agents-video-editing-skills · MIT | aprovada |
 | `nano-banana-2` | Generate images with Google Nano Banana 2 (Gemini-family flash-tier text-to-image) on RunComfy — bundled with the model's documented prompting patterns so the skill gets sharper... | prime-skills/runcomfy-agent-skills · MIT | aprovada |
 | `review-animations` | Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. | emilkowalski/skills · MIT | aprovada |
 
@@ -164,6 +176,7 @@ Origem e licença detalhadas: [`skills-terceiros.md`](skills-terceiros.md) e [`l
 | `estrategia-de-marketing` | Define a estratégia de marketing de um cliente/projeto: objetivos, canais prioritários, mensagem (a partir do posicionamento), verba e cronograma macro — antes de qualquer peça... | LKT System | aprovada |
 | `pauta-de-conteudo` | Detalha uma entrada do calendário de conteúdo em pauta pronta pra produção: ângulo, mensagem-chave, referência, formato específico. | LKT System | aprovada |
 | `performance-report` | Build a marketing performance report with key metrics, trend analysis, wins and misses, and prioritized optimization recommendations. | anthropics/knowledge-work-plugins · Apache-2.0 | aprovada |
+| `pesquisa-reels-virais-lkt` | Pesquisa Reels de um nicho, compara desempenho relativo por criador, seleciona referências, extrai estruturas e gera roteiros originais. | LKT System | aprovada |
 | `planejar-lancamento` | Planeja um lançamento de produto ou serviço para um cliente/projeto (semente, interno, em parceria ou perpétuo), usando a Fórmula de Lançamento de Érico Rocha (adaptação do Prod... | LKT System | aprovada |
 | `plano-de-campanha` | Planeja uma campanha específica (lançamento, sazonal, promocional): objetivo, público, oferta, mensagem, canais, orçamento, cronograma, peças necessárias, responsáveis, métricas... | LKT System | aprovada |
 | `publicar-tema` | Orquestra a criação completa de uma peça de conteúdo SEO + redes sociais a partir de um tema. | LKT System | aprovada |
@@ -178,7 +191,7 @@ Origem e licença detalhadas: [`skills-terceiros.md`](skills-terceiros.md) e [`l
 | Skill | Descrição | Origem | Estado |
 |---|---|---|---|
 | `abrir` | Abre uma sessão de trabalho carregando a memória do negócio (empresa, preferências, estratégia, marca) e devolve um resumo curto pro usuário. | LKT System | aprovada |
-| `atualizar` | Varre o projeto e atualiza os arquivos de contexto (`_memoria/empresa.md`, `preferencias.md`, `estrategia.md`, `CLAUDE.md`, `identidade/design-guide.md`) que ficaram desatualiza... | LKT Plus | aposentada → `atualizar-memoria` |
+| `atualizar` | Varre o projeto e atualiza os arquivos de contexto (`_memoria/empresa.md`, `preferencias.md`, `estrategia.md`, `CLAUDE.md`, `identidade/design-guide.md`) que ficaram desatualiza... | LKT Plus | aposentada |
 | `atualizar-memoria` | Varre o projeto e compara com os 13 arquivos de _memoria/ (empresa, preferências, estratégia, marca, produtos-e-servicos, processos, ferramentas, equipe, métricas, decisões, apr... | LKT System | aprovada |
 | `continuar-projeto` | Lê a memória, as decisões, as pendências e os arquivos recentes de um workspace ou projeto, e informa o próximo passo — sem repetir perguntas já respondidas. | LKT System | aprovada |
 | `cowork-plugin-customizer` | Customize a Claude Code plugin for a specific organization's tools and workflows. | anthropics/knowledge-work-plugins · Apache-2.0 | aprovada |
@@ -195,7 +208,7 @@ Origem e licença detalhadas: [`skills-terceiros.md`](skills-terceiros.md) e [`l
 | `registrar-prompt` | Gera o próximo ID sequencial de prompt (P0001, P0002...), cria o arquivo em prompts/arquivo/ a partir do template, atualiza prompts/REGISTRO.md e registra o resultado/handoff ao... | LKT System | aprovada |
 | `rotear-ambiente` | Decide ONDE continuar uma tarefa técnica — ambiente local/agente de código, chat do editor, Codex Web/GitHub, ou deploy — a partir do tipo de mudança, do escopo de arquivos e do... | LKT System | aprovada |
 | `rotear-tarefa` | Decide qual módulo e qual skill (ou cadeia de skills) atende um pedido, consultando docs/roteamento.md e docs/catalogo-skills.md, quando não é óbvio de cara qual skill usar ou q... | LKT System | aprovada |
-| `salvar` | Salva o trabalho do LKT PLUS no GitHub (commit + push). | LKT Plus | aposentada → `salvar-local` |
+| `salvar` | Salva o trabalho do LKT PLUS no GitHub (commit + push). | LKT Plus | aposentada |
 | `salvar-local` | Fecha uma sessão de trabalho: atualiza memória, decisões e pendências, atualiza índices e catálogo, registra o que foi criado/modificado, gera um resumo da sessão, roda o valida... | LKT System | aprovada |
 | `skill-creator` | Create new skills, modify and improve existing skills, and measure skill performance. | anthropics/skills · Apache-2.0 | aprovada |
 | `validar-sistema` | Roda a validação estrutural do sistema (tools/validar.js) e traduz o resultado em linguagem de conversa: o que está certo, o que é problema real, o que é aviso, e o que fazer a... | LKT System | aprovada |

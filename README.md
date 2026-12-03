@@ -2,7 +2,7 @@
 
 Biblioteca central de skills da Lokat para Claude Code e Codex: estratégia,
 marketing, conteúdo, páginas e lojas, tecnologia, automação, financeiro,
-food service e audiovisual. Cada projeto instala **só o que precisa**; esta
+food service e audiovisual, incluindo pesquisa de Reels, motion e edição de vídeo com IA. Cada projeto instala **só o que precisa**; esta
 biblioteca é a fonte de atualização e auditoria.
 
 - **Biblioteca central** (este repositório): skills, registro de origem e
