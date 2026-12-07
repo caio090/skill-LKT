@@ -2,7 +2,7 @@
 
 Biblioteca central de skills da Lokat para Claude Code e Codex: estratégia,
 marketing, conteúdo, páginas e lojas, tecnologia, automação, financeiro,
-food service e audiovisual, incluindo pesquisa de Reels, motion e edição de vídeo com IA. Cada projeto instala **só o que precisa**; esta
+food service e audiovisual, incluindo pesquisa de Reels, motion, geração com Wan2.2 e edição de vídeo com IA. Cada projeto instala **só o que precisa**; esta
 biblioteca é a fonte de atualização e auditoria.
 
 - **Biblioteca central** (este repositório): skills, registro de origem e
@@ -15,7 +15,7 @@ biblioteca é a fonte de atualização e auditoria.
 ## Começar em 5 minutos
 
 ```bash
-git clone https://github.com/caio090/skill-LKT.git && cd skill-LKT
+git clone --recurse-submodules https://github.com/caio090/skill-LKT.git && cd skill-LKT
 
 # 1. Ver perfis e skills disponíveis
 python3 tools/instalar_lkt.py --list
@@ -28,6 +28,8 @@ python3 tools/instalar_lkt.py --project ../meu-projeto --profile web --apply
 
 # 4. Depois, no projeto: commitar .claude/skills/ e .lkt/instalacao.json
 ```
+
+Se o repositório já estiver clonado sem submódulos, execute `git submodule update --init --recursive`. Os pesos Wan2.2 não são baixados com o submódulo.
 
 Perfis: `base`, `web`, `app`, `ecommerce`, `marketing`, `audiovisual`,
 `automacao`, `operacao`, `dados`, `cliente-local` ([`registry/perfis.json`](registry/perfis.json)).
@@ -101,7 +103,7 @@ instala skills locais. Detalhes em [`docs/compatibilidade.md`](docs/compatibilid
 | `.claude/skills/` | Skills aprovadas (e as aposentadas/pendentes, marcadas no registro) |
 | `registry/` | `fontes.json` (curadoria), `skills.json` (gerado), schema, perfis |
 | `terceiros/codex/` | Plugins e skills do Codex como referência; não instalados pelo instalador |
-| `vendor/` | Submódulos de referência (superpowers, kursku/skills, Dify); não copiados |
+| `vendor/` | Submódulos de referência (superpowers, kursku/skills, Dify e Wan2.2); não copiados |
 | `tools/` | `instalar_lkt.py`, `registro.py`, `validar.js` |
 | `tests/` | Testes do instalador, do parser de links e dos exemplos |
 | `docs/` | Licenças, compatibilidade, roteamento, sandbox, auditorias |

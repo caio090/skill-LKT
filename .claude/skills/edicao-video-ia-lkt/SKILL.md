@@ -25,6 +25,9 @@ Editor de Vídeo/
 
 Não crie outras pastas principais sem necessidade. O usuário pode escolher outra estrutura, mas ensine primeiro este modelo de três pastas.
 
+## Limite entre geração e edição
+Se o pedido for criar cenas inéditas a partir de texto, imagem, áudio ou vídeo de referência, encaminhe para wan-video-generation-lkt. Esta skill cuida da edição e finalização dos materiais já gerados ou gravados.
+
 ## Ambiente e ferramentas
 Use Claude Desktop ou Claude Code com acesso à pasta local. Escolha o computador local e abra a pasta raiz. Uma sessão Cloud não enxerga automaticamente as pastas locais.
 

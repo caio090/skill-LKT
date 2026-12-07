@@ -1,10 +1,10 @@
 # Catálogo de skills
 
-> Arquivo GERADO por `python3 tools/registro.py catalogo` a partir de
+ > Arquivo GERADO por `python3 tools/registro.py catalogo` a partir de
 > [`registry/skills.json`](../registry/skills.json). Não editar à mão: altere
 > [`registry/fontes.json`](../registry/fontes.json) ou a skill e gere de novo.
 
-Em `.claude/skills/`: **183** skills — 134 do núcleo LKT System, 2 do LKT Plus (aposentadas, mantidas só como histórico) e 47 de terceiros.
+Em `.claude/skills/`: **184** skills — 135 do núcleo LKT System, 2 do LKT Plus (aposentadas, mantidas só como histórico) e 47 de terceiros.
 Em `terceiros/codex/`: **80** skills de referência para o Codex (não instaladas pelo instalador).
 
 Estados: **aprovada** (pode ser instalada) · **pendente** (falta verificar origem/licença) ·
@@ -37,6 +37,7 @@ Origem e licença detalhadas: [`skills-terceiros.md`](skills-terceiros.md) e [`l
 | `vertical-shorts` | Turn video into 9:16 vertical clips for YouTube Shorts, Instagram Reels and TikTok - smart reframing, blurred-background fill, safe zones, hook structure, clipping long videos i... | iamaanahmad/agents-video-editing-skills · MIT | aprovada |
 | `video-planning` | Plan a video before building it - brief, script, scene list, voiceover timing, asset checklist. | iamaanahmad/agents-video-editing-skills · MIT | aprovada |
 | `voiceover-tts` | Generate and time narration with text-to-speech (ElevenLabs, OpenAI TTS, Kokoro, Piper) or prepare a recorded voice - script prep, per-scene audio files, pacing, pronunciation,... | iamaanahmad/agents-video-editing-skills · MIT | aprovada |
+| `wan-video-generation-lkt` | Gera takes e cenas com Wan2.2 a partir de texto, imagem, áudio ou vídeo de referência, orientando modelo, hardware, instalação, prompts, geração e handoff para edição. | LKT System | aprovada |
 
 ## automacao
 
@@ -191,7 +192,7 @@ Origem e licença detalhadas: [`skills-terceiros.md`](skills-terceiros.md) e [`l
 | Skill | Descrição | Origem | Estado |
 |---|---|---|---|
 | `abrir` | Abre uma sessão de trabalho carregando a memória do negócio (empresa, preferências, estratégia, marca) e devolve um resumo curto pro usuário. | LKT System | aprovada |
-| `atualizar` | Varre o projeto e atualiza os arquivos de contexto (`_memoria/empresa.md`, `preferencias.md`, `estrategia.md`, `CLAUDE.md`, `identidade/design-guide.md`) que ficaram desatualiza... | LKT Plus | aposentada |
+| `atualizar` | Varre o projeto e atualiza os arquivos de contexto (`_memoria/empresa.md`, `preferencias.md`, `estrategia.md`, `CLAUDE.md`, `identidade/design-guide.md`) que ficaram desatualiza... | LKT Plus | aposentada → `atualizar-memoria` |
 | `atualizar-memoria` | Varre o projeto e compara com os 13 arquivos de _memoria/ (empresa, preferências, estratégia, marca, produtos-e-servicos, processos, ferramentas, equipe, métricas, decisões, apr... | LKT System | aprovada |
 | `continuar-projeto` | Lê a memória, as decisões, as pendências e os arquivos recentes de um workspace ou projeto, e informa o próximo passo — sem repetir perguntas já respondidas. | LKT System | aprovada |
 | `cowork-plugin-customizer` | Customize a Claude Code plugin for a specific organization's tools and workflows. | anthropics/knowledge-work-plugins · Apache-2.0 | aprovada |
@@ -208,7 +209,7 @@ Origem e licença detalhadas: [`skills-terceiros.md`](skills-terceiros.md) e [`l
 | `registrar-prompt` | Gera o próximo ID sequencial de prompt (P0001, P0002...), cria o arquivo em prompts/arquivo/ a partir do template, atualiza prompts/REGISTRO.md e registra o resultado/handoff ao... | LKT System | aprovada |
 | `rotear-ambiente` | Decide ONDE continuar uma tarefa técnica — ambiente local/agente de código, chat do editor, Codex Web/GitHub, ou deploy — a partir do tipo de mudança, do escopo de arquivos e do... | LKT System | aprovada |
 | `rotear-tarefa` | Decide qual módulo e qual skill (ou cadeia de skills) atende um pedido, consultando docs/roteamento.md e docs/catalogo-skills.md, quando não é óbvio de cara qual skill usar ou q... | LKT System | aprovada |
-| `salvar` | Salva o trabalho do LKT PLUS no GitHub (commit + push). | LKT Plus | aposentada |
+| `salvar` | Salva o trabalho do LKT PLUS no GitHub (commit + push). | LKT Plus | aposentada → `salvar-local` |
 | `salvar-local` | Fecha uma sessão de trabalho: atualiza memória, decisões e pendências, atualiza índices e catálogo, registra o que foi criado/modificado, gera um resumo da sessão, roda o valida... | LKT System | aprovada |
 | `skill-creator` | Create new skills, modify and improve existing skills, and measure skill performance. | anthropics/skills · Apache-2.0 | aprovada |
 | `validar-sistema` | Roda a validação estrutural do sistema (tools/validar.js) e traduz o resultado em linguagem de conversa: o que está certo, o que é problema real, o que é aviso, e o que fazer a... | LKT System | aprovada |
@@ -266,7 +267,7 @@ Origem e licença detalhadas: [`skills-terceiros.md`](skills-terceiros.md) e [`l
 | `ux-copy` | Write or review UX copy — microcopy, error messages, empty states, CTAs. | anthropics/knowledge-work-plugins · Apache-2.0 | aprovada |
 | `web-artifacts-builder` | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). | anthropics/skills · Apache-2.0 | aprovada |
 
-## Referência Codex (`terceiros/codex/`)
+## Referência Codex (`terceiros/codex/)
 
 | ID | Fonte | Licença | Estado |
 |---|---|---|---|

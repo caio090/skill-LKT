@@ -1,6 +1,6 @@
 {
  "_gerado_por": "tools/registro.py build — não editar à mão",
- "total": 263,
+ "total": 264,
  "skills": [
   {
    "id": "abrir",
@@ -30,7 +30,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -65,7 +65,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "link ../../CONNECTORS.md -> CONNECTORS.md",
    "substituta": null,
    "duplicata_intencional": null
@@ -98,7 +98,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -131,7 +131,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -164,7 +164,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -197,7 +197,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -230,7 +230,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -263,7 +263,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -298,7 +298,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -333,7 +333,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
    "substituta": null,
    "duplicata_intencional": null
@@ -368,7 +368,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -401,7 +401,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -434,7 +434,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -467,7 +467,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -500,7 +500,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -535,7 +535,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -570,7 +570,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -603,7 +603,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -636,7 +636,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -669,7 +669,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -702,7 +702,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "Só cobria 3 dos 13 arquivos de memória (decisão registrada no LKT da Tayannara em 2026-07-26).",
    "substituta": "atualizar-memoria",
    "duplicata_intencional": null
@@ -735,7 +735,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -770,7 +770,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
    "substituta": null,
    "duplicata_intencional": null
@@ -803,7 +803,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -836,7 +836,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -869,7 +869,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -902,7 +902,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -935,7 +935,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -968,7 +968,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1003,7 +1003,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
    "substituta": null,
    "duplicata_intencional": null
@@ -1038,7 +1038,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "link ../../CONNECTORS.md -> CONNECTORS.md",
    "substituta": null,
    "duplicata_intencional": null
@@ -1071,7 +1071,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1104,7 +1104,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1137,7 +1137,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1170,7 +1170,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1203,7 +1203,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1236,7 +1236,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1271,7 +1271,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "link ../../CONNECTORS.md -> CONNECTORS.md",
    "substituta": null,
    "duplicata_intencional": null
@@ -1304,7 +1304,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1339,7 +1339,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1374,7 +1374,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
    "substituta": null,
    "duplicata_intencional": null
@@ -1407,7 +1407,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1440,7 +1440,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1473,7 +1473,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1506,7 +1506,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1541,7 +1541,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1574,7 +1574,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1607,7 +1607,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1640,7 +1640,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1673,7 +1673,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1706,7 +1706,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1739,7 +1739,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1772,7 +1772,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1805,7 +1805,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1838,7 +1838,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1871,7 +1871,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1904,7 +1904,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1937,7 +1937,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -1970,7 +1970,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2003,7 +2003,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2036,7 +2036,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2069,7 +2069,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2102,7 +2102,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2135,7 +2135,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2168,7 +2168,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2201,7 +2201,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2234,7 +2234,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2267,7 +2267,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2300,7 +2300,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2333,7 +2333,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2366,7 +2366,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2399,7 +2399,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2432,7 +2432,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2465,7 +2465,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2498,7 +2498,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2531,7 +2531,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2564,7 +2564,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2597,7 +2597,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2630,7 +2630,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2663,7 +2663,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2696,7 +2696,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2729,7 +2729,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2762,7 +2762,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2795,7 +2795,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2828,7 +2828,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2861,7 +2861,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2894,7 +2894,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2927,7 +2927,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2960,7 +2960,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -2993,7 +2993,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3026,7 +3026,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3059,7 +3059,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3092,7 +3092,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3125,7 +3125,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3158,7 +3158,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3191,7 +3191,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3224,7 +3224,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3257,7 +3257,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3290,7 +3290,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3323,7 +3323,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3356,7 +3356,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3389,7 +3389,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3422,7 +3422,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3457,7 +3457,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3492,7 +3492,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3527,7 +3527,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3562,7 +3562,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3597,7 +3597,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3632,7 +3632,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3667,7 +3667,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3702,7 +3702,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3737,7 +3737,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3772,7 +3772,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3807,7 +3807,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3842,7 +3842,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3877,7 +3877,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3912,7 +3912,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3947,7 +3947,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -3982,7 +3982,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4017,7 +4017,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4052,7 +4052,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4087,7 +4087,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4122,7 +4122,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4157,7 +4157,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4192,7 +4192,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4227,7 +4227,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "link ../../CONNECTORS.md -> CONNECTORS.md",
    "substituta": null,
    "duplicata_intencional": null
@@ -4260,7 +4260,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4293,7 +4293,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4328,7 +4328,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4361,7 +4361,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4397,7 +4397,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4432,7 +4432,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4467,7 +4467,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4500,7 +4500,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4533,7 +4533,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4566,7 +4566,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4599,7 +4599,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4632,7 +4632,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4665,7 +4665,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4698,7 +4698,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4731,7 +4731,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4764,7 +4764,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4799,7 +4799,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "link ../../CONNECTORS.md -> CONNECTORS.md",
    "substituta": null,
    "duplicata_intencional": null
@@ -4832,7 +4832,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4867,7 +4867,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "link ../../CONNECTORS.md -> CONNECTORS.md",
    "substituta": null,
    "duplicata_intencional": null
@@ -4902,7 +4902,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "link ../../CONNECTORS.md -> CONNECTORS.md",
    "substituta": null,
    "duplicata_intencional": null
@@ -4935,7 +4935,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -4968,7 +4968,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5001,7 +5001,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5034,7 +5034,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5067,7 +5067,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5100,7 +5100,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5133,7 +5133,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5168,7 +5168,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "link ../../CONNECTORS.md -> CONNECTORS.md",
    "substituta": null,
    "duplicata_intencional": null
@@ -5201,7 +5201,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5234,7 +5234,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5271,7 +5271,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5304,7 +5304,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5339,7 +5339,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "link ../../CONNECTORS.md -> CONNECTORS.md",
    "substituta": null,
    "duplicata_intencional": null
@@ -5374,7 +5374,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5407,7 +5407,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5440,7 +5440,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5473,7 +5473,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5506,7 +5506,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5539,7 +5539,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5572,7 +5572,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5605,7 +5605,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5638,7 +5638,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5671,7 +5671,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5704,7 +5704,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5739,7 +5739,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5772,7 +5772,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5808,7 +5808,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5841,7 +5841,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5874,7 +5874,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5907,7 +5907,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5940,7 +5940,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -5973,7 +5973,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6008,7 +6008,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6043,7 +6043,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6080,7 +6080,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6113,7 +6113,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6146,7 +6146,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6179,7 +6179,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6212,7 +6212,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6245,7 +6245,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6278,7 +6278,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6311,7 +6311,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6346,7 +6346,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
    "substituta": null,
    "duplicata_intencional": null
@@ -6381,7 +6381,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
    "substituta": null,
    "duplicata_intencional": null
@@ -6418,7 +6418,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "Promovida de terceiros/codex para uso no Claude Code; cópia idêntica.",
    "substituta": null,
    "duplicata_intencional": "codex.samautomation-workflows/n8n-workflow-check"
@@ -6455,7 +6455,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "Cita ../nano-banana-edit, skill irmã não importada.",
    "substituta": null,
    "duplicata_intencional": null
@@ -6488,7 +6488,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6521,7 +6521,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6554,7 +6554,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6587,7 +6587,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6620,7 +6620,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6653,7 +6653,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6686,7 +6686,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6721,7 +6721,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "link ../../CONNECTORS.md -> CONNECTORS.md",
    "substituta": null,
    "duplicata_intencional": null
@@ -6754,7 +6754,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6790,7 +6790,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6823,7 +6823,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6856,7 +6856,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6889,7 +6889,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6922,7 +6922,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6955,7 +6955,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -6988,7 +6988,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7021,7 +7021,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7054,7 +7054,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7087,7 +7087,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7120,7 +7120,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7153,7 +7153,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7186,7 +7186,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7219,7 +7219,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7252,7 +7252,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7285,7 +7285,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7318,7 +7318,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7351,7 +7351,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7384,7 +7384,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7417,7 +7417,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7450,7 +7450,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7483,7 +7483,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7516,7 +7516,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7549,7 +7549,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7582,7 +7582,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7615,7 +7615,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7648,7 +7648,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7681,7 +7681,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7714,7 +7714,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7747,7 +7747,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7780,7 +7780,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7813,7 +7813,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7846,7 +7846,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7881,7 +7881,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "link ../../CONNECTORS.md -> CONNECTORS.md",
    "substituta": null,
    "duplicata_intencional": null
@@ -7914,7 +7914,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7947,7 +7947,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -7984,7 +7984,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -8019,7 +8019,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -8052,7 +8052,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -8085,7 +8085,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -8118,7 +8118,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -8151,7 +8151,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -8184,7 +8184,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -8217,7 +8217,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -8250,7 +8250,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "Fazia commit + push automático no GitHub, violando a regra de nunca dar push sem autorização (decisão de 2026-07-26).",
    "substituta": "salvar-local",
    "duplicata_intencional": null
@@ -8283,7 +8283,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -8316,7 +8316,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -8349,7 +8349,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -8384,7 +8384,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "link ../../CONNECTORS.md -> CONNECTORS.md",
    "substituta": null,
    "duplicata_intencional": null
@@ -8419,7 +8419,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
    "substituta": null,
    "duplicata_intencional": null
@@ -8454,7 +8454,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -8487,7 +8487,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -8522,7 +8522,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "Somente orientação; nunca aplicar migração em produção a partir da skill (docs/sandbox.md).",
    "substituta": null,
    "duplicata_intencional": null
@@ -8555,7 +8555,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -8590,7 +8590,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -8625,7 +8625,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -8660,7 +8660,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "link ../../CONNECTORS.md -> CONNECTORS.md",
    "substituta": null,
    "duplicata_intencional": null
@@ -8693,7 +8693,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
@@ -8728,7 +8728,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
    "substituta": null,
    "duplicata_intencional": null
@@ -8763,7 +8763,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
    "substituta": null,
    "duplicata_intencional": null
@@ -8798,8 +8798,41 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
+   "substituta": null,
+   "duplicata_intencional": null
+  },
+  {
+   "id": "wan-video-generation-lkt",
+   "nome": "wan-video-generation-lkt",
+   "descricao": "Gera takes e cenas com Wan2.2 a partir de texto, imagem, áudio ou vídeo de referência, orientando modelo, hardware, instalação, prompts, geração e handoff para edição.",
+   "categoria": "audiovisual",
+   "caminho": ".claude/skills/wan-video-generation-lkt",
+   "hash_skill_md": "18690384f202bc193abda5c55a4971cc106fa02100251dff8c73210e2fad1729",
+   "hash_arvore": "784f65c0243ffcac22912ae5f14c2a53f4ad8aa4361da598dd27407e550da6c8",
+   "arquivos_licenca": [],
+   "origem_tipo": "autoral",
+   "fonte": "lkt-system",
+   "repositorio": "https://github.com/caio090/skill-LKT",
+   "licenca": null,
+   "evidencia_licenca": "Conteúdo autoral da Lokat. Repositório sem LICENSE na raiz: escolha da licença é decisão do dono (ver docs/licencas.md).",
+   "versao_origem": "1.0.0",
+   "estado_upstream": "nao_aplicavel",
+   "estado": "aprovada",
+   "mecanismo_instalacao": "tools/instalar_lkt.py (cópia controlada para .claude/skills ou .agents/skills)",
+   "dependencias": [],
+   "ambientes": {
+    "claude-code": "formato_valido",
+    "codex": "formato_valido_nao_testado",
+    "chatgpt": "sem_instalacao_local"
+   },
+   "testes": [
+    "tools/validar.js (frontmatter)",
+    "tools/registro.py check"
+   ],
+   "revisao": "2026-12-07",
+   "observacoes": "Integração LKT para o modelo Wan2.2. O código upstream é referenciado pelo submódulo vendor/wan2.2; os pesos são downloads separados.",
    "substituta": null,
    "duplicata_intencional": null
   },
@@ -8836,7 +8869,7 @@
     "tools/validar.js (frontmatter)",
     "tools/registro.py check"
    ],
-   "revisao": "2026-12-03",
+   "revisao": "2026-12-07",
    "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null

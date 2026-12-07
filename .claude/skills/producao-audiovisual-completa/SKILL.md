@@ -7,10 +7,13 @@ description: Orquestra produção audiovisual do briefing à distribuição, inc
 
 Esta é a skill central do módulo audiovisual do LKT. Coordena pesquisa, roteiro, produção, edição, aprovação, agenda e aprendizado. Chama especialistas e escolhe o caminho adequado ao pedido.
 
-## Três skills especializadas
+## Quatro módulos especializados
 1. **Pesquisa e desmontagem:** pesquisa-reels-virais-lkt, apoiada por analisar-video.
 2. **Guia de estilo:** estilo-video-lkt.
-3. **Edição assistida:** edicao-video-ia-lkt, apoiada pelas skills de motion, áudio, legenda e vídeo vertical.
+3. **Geração de cenas:** wan-video-generation-lkt, para criar takes com IA a partir de texto, imagem, áudio ou vídeo de referência.
+4. **Edição assistida:** edicao-video-ia-lkt, apoiada pelas skills de motion, áudio, legenda e vídeo vertical.
+
+Os módulos são separados para facilitar manutenção e instalação. Não são quatro etapas obrigatórias em todo pedido. O orquestrador usa apenas o que a tarefa exige.
 
 As três são módulos separados para facilitar manutenção e instalação. Não são três etapas obrigatórias em todo pedido. O orquestrador usa apenas o que a tarefa exige.
 
@@ -21,11 +24,12 @@ As três são módulos separados para facilitar manutenção e instalação. Nã
 4. Roteiro: gere roteiro-maquina.md com GANCHO, ESTRUTURA, CORPO e CHAMADA, além da decupagem completa.
 5. Guia visual: estilo-video-lkt cria estilo.md a partir de 3 a 5 referências aprovadas.
 6. Produção: roteiro-audiovisual, storyboard, lista-de-planos, plano-de-captacao e direcao-de-cena.
-7. Pós-produção: voz/narração, animação, legendas, mixagem, cortes, preview e edição local via edicao-video-ia-lkt.
-8. Reels de teste: crie variações controladas de gancho ou primeira imagem e defina métrica e critério de decisão.
-9. Aprovação: mostre roteiro, preview, legenda, capa, CTA e pendências. Só avance após aprovação humana.
-10. Agenda e publicação: registre no calendário do ContentOS. Agendamento e publicação externos exigem integração funcional e autorização explícita.
-11. Aprendizado: leia métricas reais depois da publicação e registre o que repetir, ajustar ou abandonar.
+7. Geração opcional: use wan-video-generation-lkt para takes que precisem ser criados por IA. Não confunda geração de cena com edição de gravação.
+8. Pós-produção: voz/narração, animação, legendas, mixagem, cortes, preview e edição local via edicao-video-ia-lkt.
+9. Reels de teste: crie variações controladas de gancho ou primeira imagem e defina métrica e critério de decisão.
+10. Aprovação: mostre roteiro, preview, legenda, capa, CTA e pendências. Só avance após aprovação humana.
+11. Agenda e publicação: registre no calendário do ContentOS. Agendamento e publicação externos exigem integração funcional e autorização explícita.
+12. Aprendizado: leia métricas reais depois da publicação e registre o que repetir, ajustar ou abandonar.
 
 ## Modo rápido
 Se o usuário já entregar vídeo, roteiro ou referência aprovada, pule pesquisa e briefing repetidos. Vá direto à análise, correção ou edição solicitada.

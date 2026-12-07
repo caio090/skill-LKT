@@ -68,7 +68,7 @@ As cópias abaixo foram selecionadas das fontes MIT listadas em docs/terceiros/R
 | video-planning | iamaanahmad/agents-video-editing-skills | MIT | Planejamento de vídeo |
 | voiceover-tts | iamaanahmad/agents-video-editing-skills | MIT | Narração e voz sintética |
 
-pesquisa-reels-virais-lkt, estilo-video-lkt e edicao-video-ia-lkt são skills autorais. HyperFrames e rea-video são ferramentas externas instaladas de suas fontes oficiais, não cópias de código neste repositório. Consulte docs/terceiros/VIDEO-TOOLS-ORIGEM.md.
+pesquisa-reels-virais-lkt, estilo-video-lkt, edicao-video-ia-lkt e wan-video-generation-lkt são skills autorais do LKT. Wan2.2 é o modelo externo: seu código é referenciado pelo submódulo vendor/wan2.2 sob Apache-2.0; os pesos são downloads separados e não são copiados para o LKT. HyperFrames e rea-video são ferramentas externas instaladas de suas fontes oficiais. Consulte docs/terceiros/VIDEO-TOOLS-ORIGEM.md.
 
 ## Em `terceiros/codex/` (biblioteca do Codex, não carregada sozinha)
 

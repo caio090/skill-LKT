@@ -10,3 +10,7 @@
 [submodule "vendor/mazyos"]
 	path = vendor/mazyos
 	url = https://github.com/mazzeoia/MazyOS.git
+
+[submodule "vendor/wan2.2"]
+	path = vendor/wan2.2
+	url = https://github.com/Wan-Video/Wan2.2.git

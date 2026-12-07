@@ -1,6 +1,6 @@
 {
   "_leia": "Fonte de verdade CURADA (editada à mão) da proveniência, licença, categoria e estado de cada skill. O arquivo registry/skills.json é GERADO a partir deste + da árvore real por `python3 tools/registro.py build`. Valor desconhecido = null ou \"nao_verificado\"; nunca inventar.",
-  "revisao": "2026-12-03",
+  "revisao": "2026-12-07",
   "fontes": {
     "lkt-system": {
       "tipo": "autoral",
@@ -356,7 +356,8 @@
       "video-planning",
       "voiceover-tts",
       "estilo-video-lkt",
-      "edicao-video-ia-lkt"
+      "edicao-video-ia-lkt",
+      "wan-video-generation-lkt"
     ],
     "documentos-processos": [
       "analisar-dados",
