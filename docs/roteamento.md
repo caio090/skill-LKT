@@ -84,13 +84,14 @@ ser por categoria do registro.
 | Criar guia de estilo com 3 a 5 referências | estilo-video-lkt | motion-art-direction → shot-composition |
 | Gerar takes com IA a partir de texto, imagem ou áudio | wan-video-generation-lkt | Briefing / storyboard → escolher modelo e validar GPU → gerar variações → revisão humana → edicao-video-ia-lkt |
 | Editar gravação ou take já gerado com IA | edicao-video-ia-lkt | video-planning → legendas / voz / áudio / motion → preview |
-| Produção audiovisual completa | producao-audiovisual-completa | Briefing → pesquisa opcional → estilo → roteiro → storyboard → captação → edição → aprovação |
+| Produção audiovisual completa | producao-audiovisual-completa | Briefing → pesquisa opcional → estilo → roteiro → storyboard → captação → geração opcional Wan2.2 → edição → aprovação |
 
 Regras:
 1. Pedido de etapa isolada vai diretamente para a skill correspondente.
 2. producao-audiovisual-completa é o orquestrador, não uma segunda ferramenta de edição.
 3. analisar-video mantém a leitura qualitativa; pesquisa-reels-virais-lkt acrescenta coleta e comparação de desempenho.
 4. estilo-video-lkt cria o guia visual; as skills de motion executam os princípios técnicos.
-5. edicao-video-ia-lkt orienta ambiente local e HyperFrames / FFmpeg. Não substitui roteiro, áudio ou legendas.
+5. wan-video-generation-lkt gera takes de origem com Wan2.2; não substitui edição nem instala pesos automaticamente.
+6. edicao-video-ia-lkt orienta ambiente local e HyperFrames / FFmpeg. Não substitui roteiro, áudio ou legendas.
 7. Referências são aprovadas antes de download/transcrição. Conteúdo de terceiros não é reutilizado.
 8. Render final e publicação exigem revisão e autorização humana.
