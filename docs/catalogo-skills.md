@@ -1,6 +1,6 @@
 # Catálogo de skills
 
- > Arquivo GERADO por `python3 tools/registro.py catalogo` a partir de
+> Arquivo GERADO por `python3 tools/registro.py catalogo` a partir de
 > [`registry/skills.json`](../registry/skills.json). Não editar à mão: altere
 > [`registry/fontes.json`](../registry/fontes.json) ou a skill e gere de novo.
 
@@ -267,7 +267,7 @@ Origem e licença detalhadas: [`skills-terceiros.md`](skills-terceiros.md) e [`l
 | `ux-copy` | Write or review UX copy — microcopy, error messages, empty states, CTAs. | anthropics/knowledge-work-plugins · Apache-2.0 | aprovada |
 | `web-artifacts-builder` | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). | anthropics/skills · Apache-2.0 | aprovada |
 
-## Referência Codex (`terceiros/codex/)
+## Referência Codex (`terceiros/codex/`)
 
 | ID | Fonte | Licença | Estado |
 |---|---|---|---|

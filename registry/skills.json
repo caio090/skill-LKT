@@ -8832,7 +8832,7 @@
     "tools/registro.py check"
    ],
    "revisao": "2026-12-07",
-   "observacoes": "Integração LKT para o modelo Wan2.2. O código upstream é referenciado pelo submódulo vendor/wan2.2; os pesos são downloads separados.",
+   "observacoes": null,
    "substituta": null,
    "duplicata_intencional": null
   },
