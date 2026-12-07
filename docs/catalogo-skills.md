@@ -1,6 +1,6 @@
 # Catálogo de skills
 
-> Arquivo GERADO por `python3 tools/registro.py catalogo` a partir de
+ > Arquivo GERADO por `python3 tools/registro.py catalogo` a partir de
 > [`registry/skills.json`](../registry/skills.json). Não editar à mão: altere
 > [`registry/fontes.json`](../registry/fontes.json) ou a skill e gere de novo.
 
