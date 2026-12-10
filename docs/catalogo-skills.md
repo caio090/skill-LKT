@@ -10,6 +10,7 @@ uma skill for criada, migrada ou removida — ver regra de validação em
 
 | `promptificacao-programacao-lkt` | Prompts de programação numerados, contexto, execução, validação e relatório por evidências | `modules/operacional` | Padrão definido pelo usuário |
 | `arquitetura-de-servicos-lkt` | Classifica serviços, nomes técnicos e fases; organiza escopo, preço, responsáveis, produção, cadência e handoff | `modules/operacional` / comercial / estratégia | Processo de classificação e entrega definido com a Lokat em 01/12/2026 |
+| `automacao-whatsapp-lkt` | Verifica categorias Meta, bloqueia marketing sem autorização, calcula custo mensal por período e reconcilia entrega real | `modules/automacoes` | Regra operacional autorizada pela Lokat em 10/12/2026 |
 
 ## Skills obrigatórias em cadeia
 

@@ -22,6 +22,10 @@ Colunas:
 
 _Nenhum ainda._
 
+## Regra de operação incorporada
+
+- **2026-12-10**: criar `automacao-whatsapp-lkt` com orçamento mensal por período, categoria real antes do disparo, marketing apenas com autorização específica e conferência da entrega por webhook. Incluir calculadora decimal e testes. Manter tarifas e dados de clientes fora da regra geral.
+
 ## Histórico
 
 - **2026-07-20** — REC OS criado do zero (estrutura base, memória,

@@ -21,7 +21,7 @@ skill(s) usada(s) e memória consultada.
 | Financeiro (CAC, LTV, ROI, ROAS, margem) | `modules/financeiro` | _a definir na migração_ | metricas |
 | Prompts de programação e relatórios de execução | `modules/operacional` | `promptificacao-programacao-lkt` | preferencias, cliente, projeto |
 | Operação e processos internos | `modules/operacional` | _a definir na migração_ | processos, equipe |
-| Automações e WhatsApp | `modules/automacoes` | _a definir na migração_ | ferramentas, processos |
+| Automações e WhatsApp, categorias Meta, custos e entrega | `modules/automacoes` | `arquitetura-de-servicos-lkt` para orçamento → `automacao-whatsapp-lkt` | ferramentas, processos, cliente e projeto |
 | Análise de dados e relatórios | `modules/dados-e-relatorios` | _a definir na migração_ | metricas |
 
 As linhas "_a definir na migração_" serão preenchidas conforme skills forem
