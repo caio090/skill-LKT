@@ -15,6 +15,8 @@ uma frase pra o usuário começar a trabalhar.
 
 ## Workflow
 
+> **Registro híbrido (obrigatório):** se o projeto ativo tem repositório, comece lendo `PROJETO.md` e as 3 últimas entradas de `ULTIMO-REGISTRO.md` na raiz dele (padrão em `docs/registro-hibrido.md`). Se não existirem, ofereça criar a partir de `templates/projeto-hibrido/`.
+
 1. Ler `.lkt-system/estado/contexto-ativo.json` (se existir) para saber cliente/
    projeto ativo, última sessão e decisões recentes.
 

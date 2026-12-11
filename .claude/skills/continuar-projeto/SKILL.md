@@ -45,6 +45,8 @@ para o usuário não precisar recontar o contexto.
 
 ## Workflow
 
+> **Registro híbrido (obrigatório):** se o projeto ativo tem repositório, comece lendo `PROJETO.md` e as 3 últimas entradas de `ULTIMO-REGISTRO.md` na raiz dele (padrão em `docs/registro-hibrido.md`). Se não existirem, ofereça criar a partir de `templates/projeto-hibrido/`.
+
 ### Passo 1 — Localizar o workspace/projeto
 
 Se não vier explícito, usar `workspace_ativo`/`projeto_ativo` de

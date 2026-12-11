@@ -51,6 +51,8 @@ conversa.
 
 ## Workflow
 
+> **Registro híbrido (obrigatório):** antes do resumo, se a sessão mexeu num repositório de projeto, acrescente a entrada no topo de `ULTIMO-REGISTRO.md` (feito, pela metade, próximo passo, ideias soltas) e atualize `PROJETO.md` se mudou objetivo, escopo ou stack. Padrão em `docs/registro-hibrido.md`.
+
 ### Passo 1 — Levantar o que mudou na sessão
 
 Revisar o que foi feito na conversa: arquivos criados, arquivos

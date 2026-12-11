@@ -40,6 +40,8 @@ Estado atual de `contexto-ativo.json`.
 
 ## Workflow
 
+> **Registro híbrido (obrigatório):** antes do resumo, se a sessão mexeu num repositório de projeto, acrescente a entrada no topo de `ULTIMO-REGISTRO.md` (feito, pela metade, próximo passo, ideias soltas) e atualize `PROJETO.md` se mudou objetivo, escopo ou stack. Padrão em `docs/registro-hibrido.md`.
+
 1. Confirmar se é encerramento (limpar `cliente_ativo`/`projeto_ativo`/
    `projeto_interno_ativo` pra `null`) ou troca (definir o próximo).
 2. Se houver pendência não registrada no projeto que está saindo de
