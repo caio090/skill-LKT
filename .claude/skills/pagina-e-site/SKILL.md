@@ -8,6 +8,8 @@ description: Estruturar página, site, landing page, microsite ou portal do zero
 Primeira skill da cadeia de site: `pagina-e-site` → `design-front-end` → `texto-natural-pt-br`.
 Ela decide **o que a página precisa dizer e em que ordem**. Não gera código e não escolhe estilo — isso fica com `design-front-end` e `vidigal-png`.
 
+Processo completo, pré-requisitos, prazos por etapa e checklist de entrega: [references/processo-criacao-site.md](references/processo-criacao-site.md).
+
 ## Quando usar
 
 - Site institucional, landing page, microsite de campanha, site de prospecção, página de produto ou de captura.
