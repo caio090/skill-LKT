@@ -48,3 +48,12 @@ Não cria argumento nem estrutura: melhora o que já existe.
 ## Saída
 
 Texto final pronto para publicar, e — quando a mudança for grande — uma linha dizendo o que saiu de genérico e virou específico. Nunca entregue o texto antigo e o novo sem dizer qual usar.
+
+
+## Revisão de headline e textos de site
+
+- Revise todo texto de site com pagina-e-site e finalize com esta skill.
+- A primeira dobra não pode ter mini título, eyebrow, kicker, overline ou rótulo acima do h1.
+- Reprove headlines genéricas, motivacionais ou intercambiáveis entre empresas. A headline deve identificar a oferta, o público ou a situação real do cliente. Se faltar contexto, registre a pergunta em vez de inventar.
+- A frase de apoio deve explicar a oferta em linguagem concreta. A chamada deve dizer qual é o próximo passo.
+- Preserve a voz do cliente e não acrescente números, promessas, resultados ou diferenciais sem fonte.
