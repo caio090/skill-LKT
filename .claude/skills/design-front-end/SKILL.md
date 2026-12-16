@@ -55,3 +55,11 @@ Link publicado (ou de preview), arquivos no repositório, checklist técnico con
 - Página bonita no desktop e ilegível no celular.
 - Dependência pesada para resolver efeito simples.
 - Publicação sem HTTPS ou com domínio errado.
+
+
+## Regras visuais específicas para sites LKT
+
+- A primeira dobra começa pelo h1, sem mini título, eyebrow, kicker, overline ou etiqueta acima da headline.
+- Não use ícones genéricos como decoração, substituto de fotografia, ilustração ou identidade do cliente, nem para preencher cards. Prefira ativos reais e autorizados da marca. Se não houver ícone ou imagem que faça sentido, não coloque um.
+- Ícone funcional só entra quando ajudar a reconhecer uma ação ou informação. Use um conjunto visual consistente, preserve acessibilidade e não dependa apenas do ícone para explicar a função.
+- Não use blocos de ícones genéricos para simular personalização. A direção visual deve partir da identidade, do setor e do material real do cliente.

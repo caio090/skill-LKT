@@ -56,3 +56,12 @@ Só então passe para `design-front-end`, informando o mapa de seções e o que 
 - Página que fala da empresa e não do problema do cliente.
 - Prova inventada, número sem fonte ou depoimento sem autorização.
 - Mais de uma chamada para ação competindo na mesma dobra.
+
+
+## Bloco de abertura LKT
+
+A primeira dobra começa diretamente na headline principal (h1). É proibido colocar mini título, eyebrow, kicker, overline ou rótulo acima dela.
+
+A headline precisa dizer algo específico sobre a oferta, o público ou o problema real do cliente. Não use chamadas prontas como “Transforme seu negócio”, “Sua empresa em outro nível” ou equivalentes. Se o briefing não trouxer informação para escrever uma promessa concreta, marque a lacuna e peça o dado.
+
+Depois do h1, use uma frase de apoio que esclareça o que é oferecido e para quem, uma chamada principal com verbo claro e, quando existir, uma prova real e autorizada. Não force os quatro elementos quando não houver prova ou quando a página não precisar dela. Cada elemento precisa ajudar a pessoa a entender ou decidir.

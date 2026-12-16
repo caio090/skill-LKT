@@ -61,3 +61,19 @@ Aprovação registrada encerra a etapa, não o projeto.
 - Expor dado de cliente fora do escopo do site.
 - Alterar site de cliente sem pedido registrado.
 - Vender módulo futuro como pronto.
+
+
+## Bloco de abertura e identidade visual
+
+A primeira dobra deve seguir esta ordem, sem inserir um mini título antes do h1:
+
+1. Headline principal (h1) concreta e própria do cliente.
+2. Frase de apoio que esclarece oferta e público.
+3. Chamada principal com verbo e próximo passo.
+4. Prova real e autorizada, quando houver.
+
+Não preencha com slogan genérico, texto de modelo ou promessa sem fonte. Se a informação necessária não existir no briefing, registre a lacuna e pergunte antes de inventar.
+
+Na direção visual, não use ícone genérico para preencher espaço, substituir foto real, ativo oficial ou elemento próprio da marca. Use ícone apenas quando tiver função clara e consistência com a identidade; quando não houver opção apropriada, deixe sem ícone.
+
+Acrescente ao checklist de revisão: headline específica; ausência de mini título acima do h1; ausência de ícone genérico decorativo; identidade do cliente preservada.
