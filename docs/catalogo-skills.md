@@ -12,6 +12,9 @@ uma skill for criada, migrada ou removida — ver regra de validação em
 | `arquitetura-de-servicos-lkt` | Classifica serviços, nomes técnicos e fases; organiza escopo, preço, responsáveis, produção, cadência e handoff | `modules/operacional` / comercial / estratégia | Processo de classificação e entrega definido com a Lokat em 01/12/2026 |
 | `automacao-whatsapp-lkt` | Verifica categorias Meta, bloqueia marketing sem autorização, calcula custo mensal por período e reconcilia entrega real | `modules/automacoes` | Regra operacional autorizada pela Lokat em 10/12/2026 |
 
+| `trafego-pago-lkt` | Funil, orçamento, Meta Ads, Google Ads, criativos, tracking, CRM e remarketing | `modules/trafego-pago` | Padrão LKT |
+| `garimpo-produtos-e-ofertas-lkt` | Pesquisa, oferta, entregáveis, landing, checkout e dossiê de produtos digitais | Produtos e ofertas | Padrão LKT |
+
 ## Skills obrigatórias em cadeia
 
 Para páginas, sites, landing pages, dashboards, portais ou interfaces:

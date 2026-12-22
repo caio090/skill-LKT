@@ -36,3 +36,5 @@ sistema) · `docs/` (manifesto, catálogo de skills, roteamento) · `tools/`
 (scripts de validação).
 
 Ver [`CLAUDE.md`](CLAUDE.md) para o detalhamento completo de cada regra.
+
+Para tráfego pago, Meta Ads, Google Ads, funil, orçamento, tracking e remarketing, carregar `.claude/skills/trafego-pago-lkt/SKILL.md`. Encadear `vidigal-png` para produzir peças visuais e `texto-natural-pt-br` para copy final. Para produtos digitais próprios, consultar `garimpo-produtos-e-ofertas-lkt` para oferta, checkout e dossiê.

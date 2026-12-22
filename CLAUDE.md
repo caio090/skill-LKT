@@ -241,3 +241,5 @@ migrar, destino dentro do REC OS, conflitos possíveis, dependências e
 alterações necessárias. Ao migrar: reescrever nomes antigos para REC OS,
 remover referências desnecessárias a MazyOS/LKT Plus, preservar créditos e
 licenças quando exigido, e não depender de skills externas não migradas.
+
+Para tráfego pago, Meta Ads, Google Ads, funil, orçamento, tracking e remarketing, carregar `.claude/skills/trafego-pago-lkt/SKILL.md`. Encadear `vidigal-png` para produzir peças visuais e `texto-natural-pt-br` para copy final. Para produtos digitais próprios, consultar `garimpo-produtos-e-ofertas-lkt` para oferta, checkout e dossiê.
