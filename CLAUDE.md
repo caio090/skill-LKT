@@ -69,11 +69,11 @@ Antes de executar qualquer tarefa, procurar skill relevante em
 `.claude/skills/`. Se existir, seguir as instruções dela. Quando mais de uma
 skill for necessária, encadear na ordem correta.
 
+**Classificação comercial e operacional:** para identificar nome e categoria de serviço, montar proposta/orçamento/escopo, separar implantação e recorrência ou definir produção, responsável, cadência, aceite e handoff, usar `.claude/skills/arquitetura-de-servicos-lkt/SKILL.md` antes das skills de execução. Não confundir redesign de logo com rebranding estratégico; nunca criar entregáveis ou preços a partir do nome técnico sozinho. A skill usa o catálogo e a memória do cliente como fontes; não substitui a execução especializada.
+
 Para criar ou complementar prompts de programação no padrão LKT, usar `.claude/skills/promptificacao-programacao-lkt/SKILL.md` e seguir suas regras de identificação, contexto, execução e relatório.
 
-Para trabalhos de design gráfico, identidade, peças visuais, artes para redes sociais,\ncartazes, anúncios, imagens, produtos e refinamento visual, carregar\n`.claude/skills/vidigal-png/SKILL.md` e sua referência completa V22 R10.\nA pesquisa visual principal segue a atualização R10: Pinterest, termo da\npeça/produto + `social media`, três referências coerentes e fusão criativa.\nPreservar Briefing Lock, Asset Integrity, Anti-Chat e Quality Control.\n\nPara qualquer trabalho de tráfego pago, mídia, campanhas, funil, orçamento, Meta Ads, Google Ads, criativos para performance, tracking, Pixel/CAPI, leads ou remarketing, carregar obrigatoriamente `.claude/skills/trafego-pago-lkt/SKILL.md`. A skill deve partir do objetivo de negócio, orçamento real e estágio do funil antes de escolher objetivo da plataforma. Com verba pequena, priorizar simplificação e concentração em vez de pulverizar campanha/conjunto. Quando houver criativo visual a produzir ou refazer, encadear `trafego-pago-lkt` → `vidigal-png`; quando houver copy final para anúncio, aplicar `texto-natural-pt-br`. Nunca publicar ou aumentar gasto sem autorização explícita.
-
-Para criação ou alteração de páginas, sites, landing pages, dashboards,
+Para trabalhos de design gráfico, identidade, peças visuais, artes para redes sociais,\ncartazes, anúncios, imagens, produtos e refinamento visual, carregar\n`.claude/skills/vidigal-png/SKILL.md` e sua referência completa V22 R12.\nA pesquisa visual principal segue a atualização R11, seção 33: Pinterest prioritário, termo da\npeça/produto + `social media`, fontes alternativas quando necessário, três referências verificadas e coerentes e fusão criativa.\nPreservar Briefing Lock, Asset Integrity, Anti-Chat e Quality Control. Aplicar Brand Scale Lock (14.1) desde o briefing, com limites dimensionais antes da geração e QC medido.\n\nPara criação ou alteração de páginas, sites, landing pages, dashboards,
 portais ou interfaces, usar obrigatoriamente, nessa ordem:
 
 1. `pagina-e-site`
@@ -241,3 +241,5 @@ migrar, destino dentro do REC OS, conflitos possíveis, dependências e
 alterações necessárias. Ao migrar: reescrever nomes antigos para REC OS,
 remover referências desnecessárias a MazyOS/LKT Plus, preservar créditos e
 licenças quando exigido, e não depender de skills externas não migradas.
+
+Para tráfego pago, Meta Ads, Google Ads, funil, orçamento, tracking e remarketing, carregar `.claude/skills/trafego-pago-lkt/SKILL.md`. Encadear `vidigal-png` para produzir peças visuais e `texto-natural-pt-br` para copy final. Para produtos digitais próprios, consultar `garimpo-produtos-e-ofertas-lkt` para oferta, checkout e dossiê.

@@ -6,20 +6,16 @@ uma skill for criada, migrada ou removida — ver regra de validação em
 
 | Skill | Descrição | Módulo relacionado | Origem |
 |---|---|---|---|
-| `vidigal-png` | Processo visual V22 R10: briefing, integridade de ativos, pesquisa Pinterest 3x1, direção de arte, tipografia, Anti-Chat e Quality Control | `modules/conteudo` / design visual | Prompt consolidado Vidigal PNG V22 R10 fornecido pelo usuário |
-
-| `trafego-pago-lkt` | Planejamento e gestão de tráfego pago: funil, orçamento, Meta Ads, Google Ads, criativos, métricas, tracking, CRM e remarketing | `modules/trafego-pago` | Padrão LKT consolidado com práticas atuais de Meta/Google e decisões do usuário |
+| `vidigal-png` | Processo visual V22 R12: briefing, integridade de ativos, pesquisa visual adaptativa 3x1, direção de arte, tipografia, Brand Scale Lock, Anti-Chat e Quality Control | `modules/conteudo` / design visual | Prompt consolidado Vidigal PNG V22 R12 fornecido pelo usuário |
 
 | `promptificacao-programacao-lkt` | Prompts de programação numerados, contexto, execução, validação e relatório por evidências | `modules/operacional` | Padrão definido pelo usuário |
+| `arquitetura-de-servicos-lkt` | Classifica serviços, nomes técnicos e fases; organiza escopo, preço, responsáveis, produção, cadência e handoff | `modules/operacional` / comercial / estratégia | Processo de classificação e entrega definido com a Lokat em 01/12/2026 |
+| `automacao-whatsapp-lkt` | Verifica categorias Meta, bloqueia marketing sem autorização, calcula custo mensal por período e reconcilia entrega real | `modules/automacoes` | Regra operacional autorizada pela Lokat em 10/12/2026 |
+
+| `trafego-pago-lkt` | Funil, orçamento, Meta Ads, Google Ads, criativos, tracking, CRM e remarketing | `modules/trafego-pago` | Padrão LKT |
+| `garimpo-produtos-e-ofertas-lkt` | Pesquisa, oferta, entregáveis, landing, checkout e dossiê de produtos digitais | Produtos e ofertas | Padrão LKT |
 
 ## Skills obrigatórias em cadeia
-
-Para tráfego pago e performance:
-
-1. `trafego-pago-lkt`
-2. `vidigal-png` quando houver criação/refação visual
-3. `texto-natural-pt-br` para copy final ao público
-
 
 Para páginas, sites, landing pages, dashboards, portais ou interfaces:
 

@@ -56,6 +56,7 @@ Antes de estruturar uma operação relevante, consultar:
 - references/TRACKING-CRM-E-REMARKETING.md para rastreamento, leads e fechamento
 - references/FRAMEWORKS-DE-FUNIL.md quando houver lançamento, escada de valor ou arquitetura de funil
 - references/TIPOS-DE-FUNIL-E-MONETIZACAO.md para identificar o modelo comercial e o tipo de funil antes de estruturar mídia
+- Para produto digital próprio, consultar também `garimpo-produtos-e-ofertas-lkt`, fases 9.4 a 9.7. Usar sua ficha de oferta, página, checkout e UTMs como entrada e devolver diagnóstico e decisão de mídia ao dossiê existente.
 - references/WHATSAPP-MENSAGENS.md sempre que a entrega incluir mensagem pronta para WhatsApp, saudação, follow-up, cobrança, aviso, relatório ou texto de atendimento
 
 ## Processo operacional
@@ -91,6 +92,8 @@ Classificar a intenção principal:
 Não transformar automaticamente cada estágio em uma campanha separada.
 
 ### 3. Arquitetura de orçamento
+
+Interpretar a verba sem periodicidade como total líquido de mídia para dois dias. Aplicar a regra de recarga e o cálculo de aumento em `references/FUNIL-E-ORCAMENTO.md`.
 
 Calcular:
 
@@ -152,7 +155,7 @@ Ao montar Meta Ads, entregar sempre:
    - Chamada para ação;
    - destino.
 
-4. **Formulário ou Mensagens**, quando existirem
+4. **Formulário ou Saudações / Mensagens**, conforme o destino
    - apresentação;
    - título;
    - descrição;
@@ -175,6 +178,8 @@ Ao montar Meta Ads, entregar sempre:
    - CRM/planilha;
    - como atribuir venda ao lead.
 
+Para compra no site, usar **Vendas → Site → Purchase** quando a conta oferecer essa configuração e o evento estiver validado. Informar **Saudações / Mensagens: não se aplica** para checkout puro. Para conversas, conferir o objetivo, o local e a meta de desempenho disponíveis e entregar saudação e mensagem de conversão. Medir conversa, lead qualificado e venda em etapas próprias.
+
 Ao montar Google Ads, seguir o padrão específico em references/GOOGLE-ADS.md.
 
 ### 5.1. Mensagens prontas para WhatsApp
@@ -193,6 +198,8 @@ Regras mínimas obrigatórias:
 - quando o usuário pedir apenas a mensagem, retornar apenas o conteúdo copiável, sem explicação antes ou depois.
 
 ### 6. Leitura de criativo
+
+Se receber vídeo, examinar imagem e áudio quando disponíveis. Registrar timestamps e indicar quais partes ficaram sem acesso. Quando o criativo estiver indisponível, entregar somente a estrutura condicional até conseguir revisar o conteúdo.
 
 Se receber vídeo:
 
@@ -255,7 +262,7 @@ Quando existe site, landing page ou checkout, verificar possibilidade de:
 - deduplicação quando browser e servidor enviam o mesmo evento;
 - identificação de origem no CRM.
 
-Se não houver tracking completo, declarar claramente o limite da análise.
+Registrar fonte, data, destino, evento esperado, evento observado e status. Para compra direta, aplicar o teste de aceite de `references/TRACKING-CRM-E-REMARKETING.md` antes de considerar Purchase validado.
 
 ### 9. CRM e ciclo comercial
 

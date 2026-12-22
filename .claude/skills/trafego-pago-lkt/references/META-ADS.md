@@ -225,3 +225,9 @@ Negócio:
   https://developers.facebook.com/docs/graph-api/reference/ad-campaign/
 - Performance 5:
   https://www.facebookblueprint.com/student/path/253157-performance-5
+
+## Diagnóstico de destino e fontes de estrutura
+
+- Conversas. Confirmar identidade, Página, conta de anúncios, caixa de entrada e vínculos do Instagram, Messenger ou WhatsApp conforme os destinos usados. Em falha de entrega para mensagens, registrar código, texto e ativo afetado. Verificar cada canal em prévia ou em teste autorizado e registrar o recebimento antes de marcar como resolvido.
+- Compra direta. Conferir preço vigente, endereço final, oferta na página e no checkout, dataset e Purchase com pedido aprovado. Escolher **Comprar agora** quando disponível e coerente com o destino. Indicar **não se aplica** em Saudações / Mensagens para checkout puro.
+- Reckless é a referência externa prioritária para revisar a estrutura Meta LKT. A incorporação da Reckless e da Mase segue pendente até localizar materiais originais identificados pelo usuário, analisar as orientações por nível e confrontar cada orientação com a documentação oficial e a interface da conta. Registrar fonte, versão e decisão adotada.

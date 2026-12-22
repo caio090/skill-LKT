@@ -91,6 +91,13 @@ Objetivo:
 
 Essas fórmulas não substituem mínimos da plataforma nem previsão de entrega.
 
+### Verba de dois dias, recarga e aumento
+
+- Verba sem periodicidade informada é o total líquido de mídia para dois dias. Respeitar prazo ou valor diário explícito. Confirmar se o valor é líquido de mídia ou teto bruto de desembolso quando o pedido indicar uma recarga ou um teto.
+- Na estimativa interna LKT para recarga Meta em que esta regra se aplique, usar 12,15% sobre o depósito (9,25% + 2,90%). Depósito bruto = verba líquida ÷ 0,8785. Impostos estimados = depósito arredondado − verba líquida. Para teto bruto, mídia estimada = teto × 0,8785. Conferir a cobrança da conta antes de tratar a estimativa como valor efetivo. Outras contas, plataformas e taxas de checkout exigem suas próprias bases.
+- Exemplo de R$ 30,00 líquidos em dois dias. Planejar R$ 15,00/dia, depósito de R$ 34,15 e R$ 4,15 de impostos estimados. Taxas de serviço e gestão ficam em linhas próprias, quando aplicáveis.
+- Comparar valores da mesma base e janela. Aumento em reais = verba nova − verba anterior. Aumento percentual = aumento em reais ÷ verba anterior × 100. De R$ 30,00 para R$ 36,00 líquidos em dois dias, mostrar +R$ 6,00 e +20%. Com base igual a zero, informar o aumento em reais e percentual não aplicável.
+
 ### Princípio de concentração
 
 Quanto menor a verba:
