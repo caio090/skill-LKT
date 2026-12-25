@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700;800;900&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1,"lnum" 1}
+.art{position:relative;width:1080px;height:1350px;overflow:hidden}
+.foto{position:absolute;inset:0;background-size:cover;background-position:center}
+.eyebrow{font-weight:700;font-size:19px;letter-spacing:.3em;text-transform:uppercase}
+.regua{width:72px;height:4px;border-radius:2px}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:14px;border-radius:999px;font-weight:700}
+.pill svg{width:30px;height:30px}

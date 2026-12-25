@@ -4,7 +4,7 @@
 > [`registry/skills.json`](../registry/skills.json). Não editar à mão: altere
 > [`registry/fontes.json`](../registry/fontes.json) ou a skill e gere de novo.
 
-Em `.claude/skills/`: **170** skills — 131 do núcleo LKT System, 2 do LKT Plus (aposentadas, mantidas só como histórico) e 37 de terceiros.
+Em `.claude/skills/`: **171** skills — 132 do núcleo LKT System, 2 do LKT Plus (aposentadas, mantidas só como histórico) e 37 de terceiros.
 Em `terceiros/codex/`: **80** skills de referência para o Codex (não instaladas pelo instalador).
 
 Estados: **aprovada** (pode ser instalada) · **pendente** (falta verificar origem/licença) ·
@@ -151,6 +151,7 @@ Origem e licença detalhadas: [`skills-terceiros.md`](skills-terceiros.md) e [`l
 | `anuncio-meta` | Monta estrutura de campanha do Meta Ads (Instagram/Facebook) a partir de briefing/estratégia: campanha, conjuntos de anúncio, públicos, criativos e copy — pronta pra configurar... | LKT System | aprovada |
 | `applying-brand-guidelines` | This skill applies consistent corporate branding and styling to all generated documents including colors, fonts, layouts, and messaging | anthropics/claude-cookbooks · MIT | aprovada |
 | `aprovar-post` | Prepara um conteúdo já aprovado (blog + carrossel + legendas, criado por publicar-tema ou carrossel) para publicação, montando um pacote local pronto pra postar. | LKT System | aprovada |
+| `arte-de-post` | Cria arte única de venda para feed (tabela de preço, agenda aberta, combo, encomendas, pacote de sessões, promoção) no padrão LKT: a IA gera só a foto, sem nenhum texto, e a tip... | LKT System | aprovada |
 | `brand-review` | Review content against your brand voice, style guide, and messaging pillars, flagging deviations by severity with specific before/after fixes. | anthropics/knowledge-work-plugins · Apache-2.0 | aprovada |
 | `calendario-de-conteudo` | Monta o calendário editorial recorrente (não de campanha específica): temas, formato, canal e frequência, coerente com a estratégia de marketing. | LKT System | aprovada |
 | `campaign-plan` | Generate a full campaign brief with objectives, audience, messaging, channel strategy, content calendar, and success metrics. | anthropics/knowledge-work-plugins · Apache-2.0 | aprovada |

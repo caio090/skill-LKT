@@ -39,6 +39,7 @@ categoria, descrição, estado) e só abre as skills escolhidas.
 | Medir funil / gargalo | `desenhar-funil` → `analisar-conversao` | `funil-de-vendas` (playbook comercial) | escolher formato de funil (é `escada-de-valor-e-funil`) |
 | Anúncio Meta/Google | `anuncio-meta` / `anuncio-google` | `knowledge/marketing/OPERACAO_DE_CAMPANHAS.md` | ativar anúncio ou criar gasto (sempre manual, com autorização) |
 | Conteúdo social | `carrossel`, `publicar-tema` | `content-creation` | — |
+| Arte única de venda (tabela de preço, agenda, combo, encomenda) | `arte-de-post` | `carrossel`, `aprovar-post` | sequência de slides educativos (é `carrossel`) |
 | Crítica de design | `design-front-end` (modo revisão) | `design-critique`, `accessibility-review` | — |
 | Texto natural | `texto-natural-pt-br` | `humanizer-pt-br` (português), `humanizer` (inglês) | — |
 | Qualidade técnica | `qa` (checklist) | `qa-e2e-playwright` (execução de testes) | `qa` como prova de teste executado |
