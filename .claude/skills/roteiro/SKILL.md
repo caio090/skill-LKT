@@ -1,10 +1,7 @@
 ---
 name: roteiro
 description: >
-  Escreve roteiro curto para vídeo de rede social (reels, stories,
-  vídeo curto) a partir de uma pauta — gancho, desenvolvimento, CTA,
-  indicação de corte/plano simples. Use quando o usuário pedir "escreve
-  o roteiro desse reels", "roteiriza esse vídeo curto".
+  Cria roteiros curtos para Reels, Stories, anúncios e motion com situação, continuidade de tela, perfil de voz e narração com Audio Tags. Use para roteirizar vídeos curtos.
 ---
 
 # roteiro — Roteiro curto para vídeo social
@@ -36,14 +33,33 @@ Tom de voz e posicionamento do projeto ativo.
 
 ## Workflow
 
-1. Gancho (primeiros 2-3 segundos — motivo de não passar o vídeo).
-2. Desenvolvimento (1 ideia central, não várias).
-3. CTA final.
-4. Indicação simples de corte/plano (quando muda o plano, texto na
-   tela, se houver).
-5. Duração estimada.
-6. Encaminhar pra `texto-natural-pt-br` antes de finalizar.
-7. Salvar em `<pasta-do-projeto-ativo>/04-marketing/roteiros/<tema>.md`.
+1. Identifique o público, a situação e a única ideia central do vídeo.
+2. Aplique a sequência abaixo. Indique o plano ou corte quando a ação mudar.
+3. Revise a fala nova e prepare o bloco de narração quando houver voz.
+4. Salvar em `<pasta-do-projeto-ativo>/04-marketing/roteiros/<tema>.md`.
+
+## Roteiro LKT e continuidade de tela
+
+Para vídeo, escolha uma situação que o público reconheça nos primeiros segundos. Mostre a ação que cria a pergunta. Desenvolva uma ideia por vez. Em anúncio curto, use esta sequência como guia e junte momentos quando necessário.
+
+| Momento | O que aparece | Fala |
+|---|---|---|
+| Começo | O dono publica o anúncio e fica com o celular na mão. | Você preparou o produto, fez o post, colocou o preço… |
+| Tensão | Ele atualiza a tela. Nenhum pedido. | Mas o pedido não veio. E aí bate aquela pergunta: “Fiz tudo… por que não vendeu?” |
+| Descoberta | Pelo olhar do comprador, o dedo procura como pedir. | Às vezes, a pessoa até viu. Só não achou onde pedir. |
+| Virada | Na mesma tela, o contato escondido ganha destaque. | Olha a diferença quando o número aparece bem aqui. |
+| Produto | A ferramenta mostra a edição do anúncio. | Agora dá pra ver o lanche, o preço e como pedir. |
+| Fecho | Volta o mesmo celular com o anúncio pronto. | Veja como montar o seu. |
+
+Exemplo fictício de estrutura. Adapte à história e às funções reais do produto. Use palavras do público e um próximo passo concreto. Evite prometer vendas. Em conteúdo sem objetivo comercial, resolva a pergunta sem forçar uma chamada de venda.
+
+Entregue a tabela com tempo estimado por momento quando houver duração alvo. Dê a cada cena uma informação nova. Ligue uma tela à próxima por objeto, gesto ou consequência. Deixe a fala avançar o raciocínio enquanto a imagem mostra a ação. Se o pedido for só de voz, vá direto à narração. Se for uma prévia para aprovação, aguarde a escolha antes de detalhar o motion.
+
+## Padrão LKT para fala
+
+Acione `voiceover-tts` sempre que houver fala, mesmo sem pedido de síntese. Entregue perfil de voz por personagem (personalidade, sotaque, vocabulário, gírias, proximidade e ritmo), direção por virada e narração integral em bloco copiável. Use somente falas e Audio Tags em inglês entre colchetes antes de mudar a intenção, como `[confused] Fiz tudo… por que não vendeu?`. Deixe cena, minutagem e efeitos fora do bloco. Para humanos, traduza a direção e dê a fala limpa. Para síntese sem suporte a tags e para legendas, use a versão limpa.
+
+Revise só texto novo com `texto-natural-pt-br`. Se já foi aprovado, confira a fala sem as tags contra o original. Preserve palavras, pontuação, ordem, preços e CTA. Separe sugestões. Não invente narração em peça sem fala. Não gere áudio sem pedido.
 
 ## Saídas
 
@@ -64,7 +80,7 @@ Roteiro cabe na duração alvo sem parecer apressado ou vazio.
 
 ## Critérios de validação
 
-Gancho, desenvolvimento e CTA presentes e na ordem certa.
+O gancho levanta uma pergunta, o desenvolvimento traz a resposta e o fecho indica o próximo passo quando cabível. Com fala, confira perfil de voz, interpretação e bloco marcado.
 
 ## Limitações
 
@@ -72,7 +88,7 @@ Não cobre produção audiovisual complexa (isso é `roteiro-audiovisual`).
 
 ## Contrato de handoff
 
-`texto-natural-pt-br` (acabamento). Se a gravação precisar de equipe/
+`texto-natural-pt-br` (texto novo) e `voiceover-tts` (fala). Se a gravação precisar de equipe/
 equipamento, encaminhar pro módulo audiovisual.
 
 ## Exemplos de gatilhos positivos

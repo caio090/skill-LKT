@@ -1,11 +1,101 @@
 ---
 name: voiceover-tts
-description: Generate and time narration with text-to-speech (ElevenLabs, OpenAI TTS, Kokoro, Piper) or prepare a recorded voice - script prep, per-scene audio files, pacing, pronunciation, cleanup and loudness. Use when the user needs a voiceover, narration, dubbing, or voice cloning guidance.
+description: >
+  Prepara áudio falado, narração, voz, locução, diálogo e dublagem com perfil de voz e Audio Tags, inclusive fora do ElevenLabs. Use para gravação humana, TTS, voiceover, timing, pronunciation, cleanup, loudness and voice cloning guidance.
 ---
 
 # Voiceover and TTS
 
-Voiceover drives the timeline. Generate it before building visuals.
+Use a voz escolhida para marcar os tempos do vídeo. Só produza a gravação quando solicitada.
+
+## Perfil de voz e Audio Tags
+
+Aplique por padrão em todo roteiro com fala, inclusive em CONTEÚDO MEU, e em pedidos isolados de áudio falado, locução, dublagem, diálogo ou gravação. Respeite pedidos de apenas texto limpo ou apenas áudio. Não crie voz em peça sem fala, trilha ou efeito isolado.
+
+1. **Perfil de voz.** Descreva em poucas linhas quem fala, com quem e em qual situação. Defina personalidade, proximidade, sotaque, vocabulário, gírias e ritmo por personagem. Respeite a voz escolhida para o projeto. Não force regionalismos nem transfira o locutor de uma marca para outra.
+2. **Direção de interpretação.** Identifique a intenção em cada virada. Por exemplo, comece como quem reconhece o esforço de alguém. Baixe a energia diante do silêncio, deixe a pergunta soar como pensamento do dono e retome a conversa com uma solução concreta. Termine com um convite leve.
+3. **Narração completa.** Entregue um bloco copiável por voz, na ordem da gravação. Inclua somente as falas e as Audio Tags em inglês entre colchetes imediatamente antes do trecho afetado. Uma tag pode conduzir várias frases. Marque mudanças reais de intenção, ritmo ou pausa. Deixe títulos, personagens, tempos, câmera, textos de tela, música e efeitos fora do bloco. Em diálogo, indique a ordem das entradas por fora.
+4. **Copy aprovada.** Ao marcar, trocar a voz ou preparar a gravação, preserve palavras, pontuação, ordem, nomes, preços e chamada final. Só altere o trecho solicitado. Confira a fala sem as tags contra o original, descontando apenas espaços de formatação. Sugira cortes e alternativas separadamente, inclusive se o texto passar do tempo.
+
+Exemplo de interpretação de um trecho, sem substituir a narração integral da entrega.
+
+```text
+[conversational] Você preparou o produto, fez o post, colocou o preço…
+[disappointed] Mas o pedido não veio.
+[thoughtful] E aí bate aquela pergunta:
+[confused] Fiz tudo… por que não vendeu?
+[serious] Às vezes, a pessoa até viu.
+[explaining] Só não achou onde pedir.
+```
+
+## Preparação por destino
+
+- **ElevenLabs.** Confirme que o modelo disponível interpreta Audio Tags, como Eleven v3. Envie a versão marcada ao modelo compatível. Evite SSML nesse modo. Use [short pause] ou pontuação natural onde couber. Tags são orientações e o efeito varia por voz.
+- **Gravação humana.** Mantenha a versão marcada para direção. Traduza a intenção de cada virada em instruções curtas em português e entregue a cópia limpa para o teleprompter. Ninguém lê os colchetes em voz alta.
+- **Outros sintetizadores.** Se o suporte for ausente ou incerto, use apenas a fala limpa na síntese. Guarde as tags como direção e passe as intenções aos controles disponíveis.
+- **Geração.** Só gere áudio quando solicitado. Se a geração já foi autorizada e a voz definida, siga direto. Prefira uma tomada contínua para monólogo curto. Ofereça reprodução na conversa quando disponível. Para ouvir de novo, use a tomada existente.
+- **Motion e legenda.** Use a fala limpa nas legendas. Meça a tomada escolhida e ajuste os cortes às palavras, pausas e reações reais. Antes da gravação, sinalize que os tempos são estimados. Confira se nenhuma indicação foi narrada antes de aprovar o áudio.
+
+## Repertório para escolher conforme a cena
+
+As tags são instruções em linguagem natural. Esta seleção mistura exemplos documentados e sugestões editoriais. A resposta varia com a voz, o modelo e o contexto. Não há uma lista fechada.
+
+### Conversa e relação
+
+- `[conversational]` Conversar com uma pessoa próxima.
+- `[friendly]` Convidar com simpatia.
+- `[warmly]` Acolher com calor na voz.
+- `[reassuring]` Acalmar quem está em dúvida.
+- `[confident]` Falar com firmeza, sem aumentar o volume.
+- `[explaining]` Tornar uma ideia fácil de acompanhar.
+
+### Curiosidade, tensão e descoberta
+
+- `[curious]` Querer descobrir algo.
+- `[thoughtful]` Pensar enquanto fala.
+- `[confused]` Fazer uma pergunta genuína.
+- `[hesitant]` Mostrar uma hesitação.
+- `[serious]` Chamar atenção para um detalhe.
+- `[disappointed]` Deixar transparecer frustração.
+- `[surprised]` Reagir a uma descoberta.
+- `[nervous]` Mostrar tensão.
+- `[relieved]` Soltar a tensão depois da resposta.
+- `[sad]` Expressar tristeza.
+- `[angry]` Expressar indignação.
+- `[tired]` Demonstrar cansaço.
+
+### Energia e humor
+
+- `[excited]` Comemorar.
+- `[enthusiastic]` Apresentar com entusiasmo.
+- `[playful]` Provocar de forma leve.
+- `[sarcastic]` Introduzir ironia, com cuidado para não ridicularizar o público.
+- `[mischievously]` Dar uma pista com tom de brincadeira.
+- `[dramatically]` Aumentar o peso dramático.
+
+### Ritmo, intensidade e pausas
+
+- `[softly]` Suavizar.
+- `[whispers]` Sussurrar.
+- `[slowly]` Desacelerar para dar clareza.
+- `[quickly]` Acelerar um trecho curto.
+- `[cautiously]` Escolher as palavras com cuidado.
+- `[short pause]` Separar duas ideias.
+- `[pause]` Dar espaço para a informação.
+- `[long pause]` Abrir espaço para uma reação visual.
+
+A duração das pausas é aproximada. Se o corte exigir precisão, ajuste na edição.
+
+### Reações vocais
+
+- `[sighs]` Suspira.
+- `[exhales]` Solta o ar.
+- `[chuckles]` Dá uma risada curta.
+- `[laughs]` Ri.
+- `[gasps]` Puxa o ar de surpresa.
+- `[clears throat]` Pigarreia.
+
+Use reações quando fizerem parte da atuação e couberem no tempo da peça.
 
 ## Choose an engine
 
@@ -21,21 +111,20 @@ Keep API keys in environment variables or a `.env` file that is git-ignored. Nev
 
 ## Prepare the script for speech
 
-- Write numbers, units and acronyms as spoken: "twenty twenty-six", "A P I" if it should be spelled, "gigabytes".
-- Add commas for breathing; use a period for a stop; avoid parentheses.
-- Put hard names in a pronunciation list and test them in a short sample first.
-- Split into **one file per scene** (`audio/scene-01.mp3`). Per-scene files let you re-record one line and keep timing flexible.
+- Em texto novo, planeje a pronúncia de siglas, nomes e números. Se houver copy aprovada, deixe a pronúncia em uma nota separada.
+- Em diálogos ou trechos independentes, use arquivos por entrada quando útil. Em monólogo, preserve a continuidade da tomada e marque as cenas na edição.
+- Use a integração disponível. No exemplo abaixo, selecione o modelo compatível com a versão de texto preparada.
 
 ## Generate (example, ElevenLabs REST)
 
 ```python
 import os, requests, pathlib
 
-def tts(text: str, voice_id: str, out: pathlib.Path) -> None:
+def tts(text: str, voice_id: str, out: pathlib.Path, *, model_id: str) -> None:
     r = requests.post(
         f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}",
         headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"], "Accept": "audio/mpeg"},
-        json={"text": text, "model_id": "eleven_multilingual_v2",
+        json={"text": text, "model_id": model_id,
               "voice_settings": {"stability": 0.5, "similarity_boost": 0.75}},
         timeout=120,
     )
@@ -51,8 +140,8 @@ Model names and endpoints change. Confirm against the provider's current docs be
 ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 audio/scene-01.mp3
 ```
 
-- Target 140 to 160 words per minute (words / seconds * 60). Re-generate with a slightly different delivery or trim the text if a scene is above 180 wpm; it will sound rushed.
-- Do not time-stretch speech by more than about 10 percent; it sounds synthetic. Rewrite instead.
+- Use a leitura e as pausas para avaliar o ritmo. Se faltar tempo, ajuste a montagem ou proponha um corte à parte. Não reescreva a fala aprovada nem gere outra tomada paga sem autorização.
+- Preserve pausas de interpretação ao limpar e montar. O intervalo no exemplo abaixo é opcional e não se aplica à tomada contínua.
 
 ## Clean up recorded voice
 

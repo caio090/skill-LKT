@@ -10,6 +10,10 @@ equivalente — a fonte completa e mais detalhada é [`CLAUDE.md`](CLAUDE.md).
   `_memoria/estrategia.md` antes de qualquer resposta ou decisão.
 - Antes de qualquer tarefa, checar se existe skill relevante em
   `.claude/skills/` e segui-la.
+- Para todo roteiro com fala e pedido de voz, locução, dublagem ou áudio
+  falado, aplicar `voiceover-tts` desde a escrita. Incluir perfil de voz,
+  direção e narração com Audio Tags. Preservar a copy aprovada em toda
+  revisão. Para roteiros, usar `roteiro` ou `roteiro-audiovisual`.
 - Para páginas, sites, landing pages, dashboards ou interfaces, encadear
   obrigatoriamente `pagina-e-site` → `design-front-end` →
   `texto-natural-pt-br`.

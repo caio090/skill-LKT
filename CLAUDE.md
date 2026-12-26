@@ -88,6 +88,18 @@ marketing, promessas sem base, repetições, travessões longos, aspas
 decorativas, listas forçadas de três itens, frases como "isso muda tudo" e
 expressões vagas do tipo "especialistas afirmam" sem fonte real.
 
+### Roteiro e narração LKT
+
+Em vídeos curtos, use `roteiro`. Para produção por cena, use
+`roteiro-audiovisual`. Mostre a situação, a tensão, a virada e o fecho
+com continuidade de tela. Em qualquer roteiro com fala ou pedido isolado
+de voz, aplique `voiceover-tts` desde a escrita, inclusive em CONTEÚDO MEU.
+Entregue perfil de voz, direção por virada e narração completa com Audio
+Tags. Adapte a entrega ao narrador. A revisão de texto nunca altera uma
+fala aprovada sem pedido. Gerar áudio é uma etapa separada, sob solicitação.
+
+### Tarefas recorrentes
+
 Ao concluir uma tarefa que não tinha skill mas parece repetível, perguntar:
 
 > "Isso pode virar uma skill pra próxima vez. Quer que eu crie?"

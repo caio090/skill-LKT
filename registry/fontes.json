@@ -601,7 +601,7 @@
     "voiceover-tts": {
       "fonte": "iamaanahmad/agents-video-editing-skills",
       "upstream": "nao_verificado",
-      "observacao": "Cópia selecionada da PR #3; licença MIT incluída na pasta e origem registrada em docs/terceiros/REDITAR-ORIGEM.md."
+      "observacao": "Adaptação LKT da cópia selecionada da PR #3 com perfil de voz e Audio Tags. Licença MIT preservada. Origem registrada em docs/terceiros/REDITAR-ORIGEM.md."
     }
   },
   "aposentadas": {

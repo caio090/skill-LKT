@@ -30,13 +30,13 @@ Origem e licença detalhadas: [`skills-terceiros.md`](skills-terceiros.md) e [`l
 | `plano-de-captacao` | Planeja a logística de gravação a partir do storyboard: cronograma de produção, lista de equipamentos, locação, equipe necessária, plano de áudio, continuidade e orçamento audio... | LKT System | aprovada |
 | `plano-de-distribuicao` | Define onde, quando e como o vídeo finalizado é publicado (plataforma, formato, legenda, campanha associada), e consolida o relatório de desempenho depois de publicado. | LKT System | aprovada |
 | `producao-audiovisual-completa` | Orquestra produção audiovisual do briefing à distribuição, incluindo pesquisa de Reels, análise de referências, guia de estilo, roteiro, storyboard, captação, edição com IA e ap... | LKT System | aprovada |
-| `roteiro` | Escreve roteiro curto para vídeo de rede social (reels, stories, vídeo curto) a partir de uma pauta — gancho, desenvolvimento, CTA, indicação de corte/plano simples. | LKT System | aprovada |
-| `roteiro-audiovisual` | Escreve roteiro completo de produção audiovisual: cena, diálogo, ação, duração e transição, a partir do briefing. | LKT System | aprovada |
+| `roteiro` | Cria roteiros curtos para Reels, Stories, anúncios e motion com situação, continuidade de tela, perfil de voz e narração com Audio Tags. | LKT System | aprovada |
+| `roteiro-audiovisual` | Escreve roteiros de produção, comerciais e institucionais com ação, diálogos, continuidade visual, perfil de voz e Audio Tags. | LKT System | aprovada |
 | `shot-composition` | This skill should be used when the user asks to "compose a frame", "set up a grid", "plan shot composition", "place the focal point", "decide where elements enter and exit", "ad... | iart-ai/motion-design-skills · MIT | aprovada |
 | `storyboard` | Detalha cada cena do roteiro em plano visual: cena, plano, enquadramento, ação, diálogo, áudio, duração, transição, referência visual e necessidade de produção. | LKT System | aprovada |
 | `vertical-shorts` | Turn video into 9:16 vertical clips for YouTube Shorts, Instagram Reels and TikTok - smart reframing, blurred-background fill, safe zones, hook structure, clipping long videos i... | iamaanahmad/agents-video-editing-skills · MIT | aprovada |
 | `video-planning` | Plan a video before building it - brief, script, scene list, voiceover timing, asset checklist. | iamaanahmad/agents-video-editing-skills · MIT | aprovada |
-| `voiceover-tts` | Generate and time narration with text-to-speech (ElevenLabs, OpenAI TTS, Kokoro, Piper) or prepare a recorded voice - script prep, per-scene audio files, pacing, pronunciation,... | iamaanahmad/agents-video-editing-skills · MIT | aprovada |
+| `voiceover-tts` | Prepara áudio falado, narração, voz, locução, diálogo e dublagem com perfil de voz e Audio Tags, inclusive fora do ElevenLabs. | iamaanahmad/agents-video-editing-skills · MIT | aprovada |
 | `wan-video-generation-lkt` | Gera takes e cenas com Wan2.2 a partir de texto, imagem, áudio ou vídeo de referência, orientando modelo, hardware, instalação, prompts, geração e handoff para edição. | LKT System | aprovada |
 
 ## automacao

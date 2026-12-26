@@ -15,17 +15,15 @@ Esta é a skill central do módulo audiovisual do LKT. Coordena pesquisa, roteir
 
 Os módulos são separados para facilitar manutenção e instalação. Não são quatro etapas obrigatórias em todo pedido. O orquestrador usa apenas o que a tarefa exige.
 
-As três são módulos separados para facilitar manutenção e instalação. Não são três etapas obrigatórias em todo pedido. O orquestrador usa apenas o que a tarefa exige.
-
 ## Fluxo ContentOS
 1. Briefing e objetivo: briefing-audiovisual.
 2. Pesquisa: pesquisa-reels-virais-lkt para descobrir e selecionar referências, quando necessário.
 3. Desmontagem: transcrição, estrutura narrativa e leitura plano a plano. Use rea-video opcionalmente para relatório e VIDEO.md.
-4. Roteiro: gere roteiro-maquina.md com GANCHO, ESTRUTURA, CORPO e CHAMADA, além da decupagem completa.
+4. Roteiro: gere roteiro-maquina.md com GANCHO, ESTRUTURA, CORPO e CHAMADA, além da decupagem completa. Use `roteiro` para vídeos curtos ou `roteiro-audiovisual` para produção por cena. Mostre a situação, a tensão e a virada na tabela Momento e tempo | O que aparece | Fala. Com fala, inclua desde a prévia o perfil de voz, a direção por virada e a narração completa com Audio Tags de `voiceover-tts`. Proteja a copy aprovada.
 5. Guia visual: estilo-video-lkt cria estilo.md a partir de 3 a 5 referências aprovadas.
 6. Produção: roteiro-audiovisual, storyboard, lista-de-planos, plano-de-captacao e direcao-de-cena.
 7. Geração opcional: use wan-video-generation-lkt para takes que precisem ser criados por IA. Não confunda geração de cena com edição de gravação.
-8. Pós-produção: voz/narração, animação, legendas, mixagem, cortes, preview e edição local via edicao-video-ia-lkt.
+8. Quando solicitado, produza a voz antes da animação. Sincronize o motion com a tomada escolhida, use legendas sem tags e finalize a mixagem, os cortes e o preview via edicao-video-ia-lkt.
 9. Reels de teste: crie variações controladas de gancho ou primeira imagem e defina métrica e critério de decisão.
 10. Aprovação: mostre roteiro, preview, legenda, capa, CTA e pendências. Só avance após aprovação humana.
 11. Agenda e publicação: registre no calendário do ContentOS. Agendamento e publicação externos exigem integração funcional e autorização explícita.
