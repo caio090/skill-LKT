@@ -88,6 +88,10 @@ marketing, promessas sem base, repetições, travessões longos, aspas
 decorativas, listas forçadas de três itens, frases como "isso muda tudo" e
 expressões vagas do tipo "especialistas afirmam" sem fonte real.
 
+### Projetos com biblioteca visual
+
+Para projetos com acervo, abra o prompt mestre e as referências visuais do projeto ativo antes de criar. Para motion, siga a seção Direção de movimento e leitura de acervo de `roteiro-audiovisual`. Marque o gatilho de áudio, o ponto de chegada e a continuidade entre planos. Entregue só a etapa solicitada. Resolva o vínculo no contexto privado da marca. Reaproveite métodos entre segmentos preservando a separação dos arquivos de cada cliente. Se a biblioteca estiver indisponível, sinalize a limitação e não trate um rascunho como aprovado.
+
 ### Roteiro e narração LKT
 
 Em vídeos curtos, use `roteiro`. Para produção por cena, use

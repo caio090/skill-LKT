@@ -33,6 +33,8 @@ Roteiro do projeto ativo.
 
 ## Workflow
 
+Para projetos com acervo, abra o prompt mestre e as referências visuais do projeto ativo antes de criar. Para motion, siga a seção Direção de movimento e leitura de acervo de `roteiro-audiovisual`. Marque o gatilho de áudio, o ponto de chegada e a continuidade entre planos. Entregue só a etapa solicitada.
+
 Pra cada cena do roteiro, detalhar:
 
 1. **Cena** — número e resumo.

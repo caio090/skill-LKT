@@ -16,6 +16,9 @@ Esta é a skill central do módulo audiovisual do LKT. Coordena pesquisa, roteir
 Os módulos são separados para facilitar manutenção e instalação. Não são quatro etapas obrigatórias em todo pedido. O orquestrador usa apenas o que a tarefa exige.
 
 ## Fluxo ContentOS
+
+Para projetos com acervo, abra o prompt mestre e as referências visuais do projeto ativo antes de criar. Para motion, siga a seção Direção de movimento e leitura de acervo de `roteiro-audiovisual`. Marque o gatilho de áudio, o ponto de chegada e a continuidade entre planos. Entregue só a etapa solicitada.
+
 1. Briefing e objetivo: briefing-audiovisual.
 2. Pesquisa: pesquisa-reels-virais-lkt para descobrir e selecionar referências, quando necessário.
 3. Desmontagem: transcrição, estrutura narrativa e leitura plano a plano. Use rea-video opcionalmente para relatório e VIDEO.md.

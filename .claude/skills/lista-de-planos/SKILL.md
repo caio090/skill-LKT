@@ -34,6 +34,8 @@ Storyboard e cronograma de produção.
 
 ## Workflow
 
+Para projetos com acervo, abra o prompt mestre e as referências visuais do projeto ativo antes de criar. Para motion, siga a seção Direção de movimento e leitura de acervo de `roteiro-audiovisual`. Marque o gatilho de áudio, o ponto de chegada e a continuidade entre planos. Entregue só a etapa solicitada.
+
 1. Pra cada plano do storyboard: tipo (geral/médio/close/detalhe),
    movimento de câmera (fixo, pan, travelling), lente sugerida (se a
    equipe usar isso).

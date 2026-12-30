@@ -33,6 +33,8 @@ Tom de voz e posicionamento do projeto ativo.
 
 ## Workflow
 
+Para projetos com acervo, abra o prompt mestre e as referências visuais do projeto ativo antes de criar. Para motion, siga a seção Direção de movimento e leitura de acervo de `roteiro-audiovisual`. Marque o gatilho de áudio, o ponto de chegada e a continuidade entre planos. Entregue só a etapa solicitada.
+
 1. Identifique o público, a situação e a única ideia central do vídeo.
 2. Aplique a sequência abaixo. Indique o plano ou corte quando a ação mudar.
 3. Revise a fala nova e prepare o bloco de narração quando houver voz.

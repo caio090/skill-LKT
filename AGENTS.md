@@ -10,6 +10,7 @@ equivalente — a fonte completa e mais detalhada é [`CLAUDE.md`](CLAUDE.md).
   `_memoria/estrategia.md` antes de qualquer resposta ou decisão.
 - Antes de qualquer tarefa, checar se existe skill relevante em
   `.claude/skills/` e segui-la.
+- Para direção visual e movimento, ler a biblioteca do projeto ativo e seguir a seção Direção de movimento e leitura de acervo de `roteiro-audiovisual`. Respeitar a técnica aprovada e a etapa pedida.
 - Para todo roteiro com fala e pedido de voz, locução, dublagem ou áudio
   falado, aplicar `voiceover-tts` desde a escrita. Incluir perfil de voz,
   direção e narração com Audio Tags. Preservar a copy aprovada em toda

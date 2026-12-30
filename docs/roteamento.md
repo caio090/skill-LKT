@@ -79,6 +79,7 @@ ser por categoria do registro.
 
 | Intenção | Skill principal | Encadeamento |
 |---|---|---|
+| Direção de movimento, personagem, variações de câmera ou reaproveitamento de cena | roteiro-audiovisual | Ler o prompt mestre e abrir as referências autorizadas do projeto. Definir foco, gatilho sonoro, trajetória, escala e saída. Detalhar em storyboard e lista-de-planos quando solicitado. |
 | Roteirizar Reels, anúncio, motion ou vídeo com cenas | roteiro ou roteiro-audiovisual | Situação → tensão → descoberta → virada → demonstração e fecho. Havendo fala, aplicar voiceover-tts já no roteiro. |
 | Preparar ou gerar voz, áudio falado, diálogo, locução ou dublagem | voiceover-tts | Perfil de voz → direção → fala completa com Audio Tags → adaptação ao narrador. Preservar a copy aprovada. Gerar apenas quando solicitado. |
 | Pesquisar Reels e referências por desempenho | pesquisa-reels-virais-lkt | Aprovar referências → analisar-video → roteiro original |
