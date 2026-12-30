@@ -78,6 +78,14 @@ A decisão que falta e quem decide.
 - Sem afirmação técnica na peça, escreva "não se aplica" na base e na confirmação.
 - Se o projeto já tem um padrão próprio de roteiro, some esta ficha a ele. Não apague o que funciona.
 
+## Só dado real
+
+- Abra e leia a fonte. Resumo de busca não conta como leitura.
+- Antes de gerar a voz, confira a fala frase por frase: confirmada, suspeita ou falta confirmar, com o link.
+- Suspeita entra na fala como suspeita ("pode ser"). Sem fonte, a frase sai ou espera o especialista.
+- Registre também a exceção que a fonte aponta, mesmo que não entre na fala.
+- Não diga que algo foi confirmado, testado ou aprovado se isso não aconteceu.
+
 ## Fala viva, sem fórmula
 
 A série pode ter voz, personagem e estrutura fixas. As palavras mudam. Antes de escrever, leia a fala dos três últimos roteiros do projeto.
@@ -102,4 +110,5 @@ Leia em voz alta. Depois compare com os roteiros anteriores: trecho igual de tr�
 - [ ] A história entrega o que o objetivo promete
 - [ ] A ação final combina com o objetivo do canal
 - [ ] Marcada e limpa têm as mesmas palavras
+- [ ] A conferência frase por frase foi feita antes da voz
 - [ ] Toda afirmação técnica tem fonte ou está na lista de confirmação
