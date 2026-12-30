@@ -103,6 +103,7 @@ Roteiro cena a cena e, quando houver fala, o bloco separado para gravação.
 
 ## Regras
 
+- Varie palavras, abertura, ritmo e chamada final entre roteiros da mesma série, conforme Fala viva no [modelo de roteiro](../roteiro/references/modelo-de-roteiro.md).
 - Toda cena serve à mensagem central do briefing — cortar cena que só
   "fica bonita" sem função narrativa.
 - Duração total bate com o formato definido no briefing.

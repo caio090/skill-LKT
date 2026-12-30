@@ -78,8 +78,26 @@ A decisão que falta e quem decide.
 - Sem afirmação técnica na peça, escreva "não se aplica" na base e na confirmação.
 - Se o projeto já tem um padrão próprio de roteiro, some esta ficha a ele. Não apague o que funciona.
 
+## Fala viva, sem fórmula
+
+A série pode ter voz, personagem e estrutura fixas. As palavras mudam. Antes de escrever, leia a fala dos três últimos roteiros do projeto.
+
+- **Abertura:** não comece dois roteiros seguidos com a mesma palavra ou o mesmo tipo de frase. Alterne situação, pergunta, reação, comentário e som sozinho.
+- **Bordão:** só existe se o dono do projeto aprovou como bordão. O resto que se repete é vício.
+- **Ritmo:** misture frase longa e curta. Uma sequência de frases de até quatro palavras soa como anúncio.
+- **Frase de efeito:** no máximo uma por roteiro. Evite fechar cada bloco com uma, como "E bate." ou "Bem na hora errada."
+- **Molde de IA:** corte "não é X, é Y", "parece X, mas é Y", "o problema é que", "com o tempo", "e agora?", pergunta respondida na frase seguinte e trio forçado, quando virarem apoio.
+- **Boca de gente:** use contração e palavra da região do público quando a voz do projeto aceitar. Se ninguém diria aquilo numa conversa, reescreva.
+- **Chamada final:** mude o verbo e o motivo. O pedido nasce da história daquele vídeo.
+- **Graça:** vem da situação, nunca da falta de conhecimento de quem assiste.
+- A variação não troca o nome da peça, do produto ou do risco. Termo que a pessoa precisa aprender se repete igual.
+
+Leia em voz alta. Depois compare com os roteiros anteriores: trecho igual de três palavras ou mais, fora de nome próprio e termo técnico, pede revisão.
+
 ## Conferência antes de entregar
 
+- [ ] A abertura e a chamada final são diferentes das três últimas
+- [ ] O tamanho das frases varia e a fala soa como conversa
 - [ ] Só com a ficha, alguém de fora explica o vídeo
 - [ ] A história entrega o que o objetivo promete
 - [ ] A ação final combina com o objetivo do canal

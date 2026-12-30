@@ -77,6 +77,7 @@ Roteiro pronto pra gravação simples (sem equipe de produção completa).
 
 ## Regras
 
+- Varie palavras, abertura, ritmo e chamada final entre roteiros da mesma série. Compare com os três últimos, conforme Fala viva no [modelo de roteiro](references/modelo-de-roteiro.md).
 - Gancho é sempre a primeira coisa escrita, não deixar pro final.
 - Uma ideia central por vídeo curto — não amontoar.
 
