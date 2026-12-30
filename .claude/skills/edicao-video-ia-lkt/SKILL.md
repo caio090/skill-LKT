@@ -79,6 +79,9 @@ rea-video é extensão opcional para desmontagem técnica plano a plano. Requer 
 - Use HyperFrames para títulos, cards e motion, seguindo estilo.md.
 - Para Reels, Shorts e TikTok, use 9:16 e 1080x1920 quando solicitado e adequado. Não force formato vertical.
 
+## Movimento
+Antes de animar ou corrigir animação dura, leia [movimento natural e revisão quadro a quadro](references/movimento-e-revisao.md). Vale para personagem, produto, corrente, cabo e comparação de peças.
+
 ## Edição por linguagem natural
 Aceite pedidos como "aumente o título do gancho", "suba a legenda para não cobrir meu rosto", "suavize o corte em 00:42" e "reduza a música durante a fala". Faça a alteração na cópia de trabalho, gere novo preview e aguarde aprovação.
 

@@ -334,7 +334,7 @@
     "tools/registro.py check"
    ],
    "revisao": "2026-12-07",
-   "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
+   "observacoes": "Cópia selecionada da PR #3; licença MIT incluída na pasta e origem registrada em docs/terceiros/REDITAR-ORIGEM.md.",
    "substituta": null,
    "duplicata_intencional": null
   },
@@ -771,7 +771,7 @@
     "tools/registro.py check"
    ],
    "revisao": "2026-12-07",
-   "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
+   "observacoes": "Cópia selecionada da PR #3; licença MIT incluída na pasta e origem registrada em docs/terceiros/REDITAR-ORIGEM.md.",
    "substituta": null,
    "duplicata_intencional": null
   },
@@ -1004,7 +1004,7 @@
     "tools/registro.py check"
    ],
    "revisao": "2026-12-07",
-   "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
+   "observacoes": "Cópia selecionada da PR #3; licença MIT incluída na pasta e origem registrada em docs/terceiros/REDITAR-ORIGEM.md.",
    "substituta": null,
    "duplicata_intencional": null
   },
@@ -1375,7 +1375,7 @@
     "tools/registro.py check"
    ],
    "revisao": "2026-12-07",
-   "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
+   "observacoes": "Cópia selecionada da PR #3; licença MIT incluída na pasta e origem registrada em docs/terceiros/REDITAR-ORIGEM.md.",
    "substituta": null,
    "duplicata_intencional": null
   },
@@ -2556,11 +2556,11 @@
   {
    "id": "edicao-video-ia-lkt",
    "nome": "edicao-video-ia-lkt",
-   "descricao": "Prepara e executa edição de vídeos com IA usando Claude Code local, HyperFrames e FFmpeg, incluindo corte de pausas, legendas, áudio, motion, preview e exportação.",
+   "descricao": "Prepara e executa edição de vídeos com IA usando Claude Desktop ou Claude Code local, HyperFrames, FFmpeg e Whisper, incluindo cortes, transcrição, legendas, áudio, motion, prev...",
    "categoria": "audiovisual",
    "caminho": ".claude/skills/edicao-video-ia-lkt",
-   "hash_skill_md": "147416a5f5d33c988114b81df07667ffb2ef796b858fa9346b0defede40ea28a",
-   "hash_arvore": "5050c265e4d0a8bdb10a921b8a0df752b42737bf69b58472ef99cbcd5e26ea1a",
+   "hash_skill_md": "825f398514d232a2b711566e999b449ca8e36390bf02a3fb97a416200d45df33",
+   "hash_arvore": "6a7f5e6cc024f691fbc5175866fb75105c300e1c897d36631ed35b7f48408e01",
    "arquivos_licenca": [],
    "origem_tipo": "autoral",
    "fonte": "lkt-system",
@@ -2571,11 +2571,7 @@
    "estado_upstream": "nao_aplicavel",
    "estado": "aprovada",
    "mecanismo_instalacao": "tools/instalar_lkt.py (cópia controlada para .claude/skills ou .agents/skills)",
-   "dependencias": [
-    "Node.js 22.19+",
-    "FFmpeg",
-    "HyperFrames instalado da fonte oficial, quando o modo de edição assistida for usado"
-   ],
+   "dependencias": [],
    "ambientes": {
     "claude-code": "formato_valido",
     "codex": "formato_valido_nao_testado",
@@ -3661,7 +3657,7 @@
     "tools/registro.py check"
    ],
    "revisao": "2026-12-07",
-   "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
+   "observacoes": "Cópia selecionada da PR #3; licença MIT incluída na pasta e origem registrada em docs/terceiros/REDITAR-ORIGEM.md.",
    "substituta": null,
    "duplicata_intencional": null
   },
@@ -3696,7 +3692,7 @@
     "tools/registro.py check"
    ],
    "revisao": "2026-12-07",
-   "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
+   "observacoes": "Cópia selecionada da PR #3; licença MIT incluída na pasta e origem registrada em docs/terceiros/REDITAR-ORIGEM.md.",
    "substituta": null,
    "duplicata_intencional": null
   },
@@ -4091,10 +4087,7 @@
    "estado_upstream": "nao_aplicavel",
    "estado": "aprovada",
    "mecanismo_instalacao": "tools/instalar_lkt.py (cópia controlada para .claude/skills ou .agents/skills)",
-   "dependencias": [
-    "Apify opcional, com token em variável de ambiente e teto de custo aprovado",
-    "rea-video opcional, Python 3.10+ e FFmpeg"
-   ],
+   "dependencias": [],
    "ambientes": {
     "claude-code": "formato_valido",
     "codex": "formato_valido_nao_testado",
@@ -5734,7 +5727,7 @@
     "tools/registro.py check"
    ],
    "revisao": "2026-12-07",
-   "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
+   "observacoes": "Cópia selecionada da PR #3; licença MIT incluída na pasta e origem registrada em docs/terceiros/REDITAR-ORIGEM.md.",
    "substituta": null,
    "duplicata_intencional": null
   },
@@ -6043,7 +6036,7 @@
     "tools/registro.py check"
    ],
    "revisao": "2026-12-07",
-   "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
+   "observacoes": "Cópia selecionada da PR #3; licença MIT incluída na pasta e origem registrada em docs/terceiros/REDITAR-ORIGEM.md.",
    "substituta": null,
    "duplicata_intencional": null
   },
@@ -6078,7 +6071,7 @@
     "tools/registro.py check"
    ],
    "revisao": "2026-12-07",
-   "observacoes": "Cópia selecionada com licença MIT preservada nesta pasta.",
+   "observacoes": "Cópia selecionada da PR #3; licença MIT incluída na pasta e origem registrada em docs/terceiros/REDITAR-ORIGEM.md.",
    "substituta": null,
    "duplicata_intencional": null
   },
