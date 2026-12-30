@@ -79,6 +79,10 @@ Ao preparar instruções de imagem, diga o que extrair de cada referência, o qu
 
 Teste o corte no mudo, depois só pelo som e por fim completo. A pessoa consegue localizar o detalhe, entender a causa e dizer o que mudou? Na revisão, registre trecho, sintoma, evidência, correção e teste. No acervo autorizado, associe cada decisão a projeto, cena, versão, fonte, estado e motivo. Para mudanças que funcionarem em outros nichos, proponha a regra geral com exemplo anônimo e uma situação em que ela não vale. Preserve o histórico e só promova uma hipótese a padrão quando houver validação. Não publique material privado no repositório.
 
+## Ficha rápida e ordem do roteiro
+
+Abra o arquivo com a ficha rápida (tema, objetivo, público, pergunta, mensagem central, ação final, objetivo do canal, formato e situação) e siga a ordem do [modelo de roteiro](../roteiro/references/modelo-de-roteiro.md), incluindo narração marcada, narração limpa, base técnica e confirmação com o especialista. Aproveite o que já está no `briefing-audiovisual`, sem perguntar de novo. O modelo soma às regras desta skill.
+
 ## História e continuidade
 
 Apresente a prévia em tabela com Momento e tempo | O que aparece | Fala. Em anúncios, use o modelo de `roteiro`. Abra com uma situação reconhecível, mostre a tensão e a pergunta do personagem. Revele uma pista, faça a virada, mostre o produto resolvendo o problema e feche com a ação esperada. Adapte ao gênero. Faça cada cena avançar a história por um gesto, objeto ou consequência que liga os planos. Se a tela já explica algo, a fala deve acrescentar uma ideia.

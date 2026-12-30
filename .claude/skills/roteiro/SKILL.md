@@ -40,6 +40,10 @@ Para projetos com acervo, abra o prompt mestre e as referências visuais do proj
 3. Revise a fala nova e prepare o bloco de narração quando houver voz.
 4. Salvar em `<pasta-do-projeto-ativo>/04-marketing/roteiros/<tema>.md`.
 
+## Ficha rápida e ordem do roteiro
+
+Todo roteiro abre com a ficha rápida: tema, objetivo, para quem, pergunta que segura, mensagem central, ação no final, objetivo do canal, formato e situação. Depois vêm história e fala, voz, narração marcada, narração limpa para legenda, base técnica, confirmação com o especialista, referências e próximo passo. Use o [modelo de roteiro](references/modelo-de-roteiro.md). Ele acrescenta itens de leitura e não substitui nenhuma regra abaixo. Em pedido só de voz, vá direto à narração.
+
 ## Roteiro LKT e continuidade de tela
 
 Para vídeo, escolha uma situação que o público reconheça nos primeiros segundos. Mostre a ação que cria a pergunta. Desenvolva uma ideia por vez. Em anúncio curto, use esta sequência como guia e junte momentos quando necessário.
@@ -82,7 +86,7 @@ Roteiro cabe na duração alvo sem parecer apressado ou vazio.
 
 ## Critérios de validação
 
-O gancho levanta uma pergunta, o desenvolvimento traz a resposta e o fecho indica o próximo passo quando cabível. Com fala, confira perfil de voz, interpretação e bloco marcado.
+A ficha rápida explica o vídeo sozinha e a história cumpre o objetivo dela. O gancho levanta uma pergunta, o desenvolvimento traz a resposta e o fecho indica o próximo passo quando cabível. Com fala, confira perfil de voz, interpretação e bloco marcado.
 
 ## Limitações
 
