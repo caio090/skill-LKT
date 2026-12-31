@@ -297,6 +297,8 @@ Antes de mudar algo, responder:
 
 Evitar "otimização por ansiedade".
 
+Para infoprodutos, aplicar também a seção “Continuidade do anúncio à compra” de `garimpo-produtos-e-ofertas-lkt` (9.4). Distinguir quantidade de anúncios, conceitos e ganchos. Separar gasto, receita atribuída e contribuição por pedido aprovado antes de recomendar escala.
+
 ## Padrão de orçamento LKT
 
 O orçamento define a largura do teste, não a qualidade do raciocínio.
